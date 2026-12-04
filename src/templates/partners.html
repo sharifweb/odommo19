@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero, logo, logo_tile %}
+{% block main %}
+{{ page_hero('Partners', partner_count ~ ' organisations have worked with Odommo \'19 on at least one activity since 2018. Open a partner to see everything we did together.', [(None,'Partners')], R, img='pw-03-gold-market.jpg') }}
+<section class="section" style="padding-bottom:40px"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Key partners</span><h2>Organisations we work with most</h2></div></div>
+  <div class="logo-wall">{% for p in key %}{{ logo_tile(p, R) }}{% endfor %}</div>
+</div></section>
+{% for g, items in grouped %}
+<section class="section{% if loop.index is odd %} alt{% endif %}" style="padding:56px 0"><div class="wrap">
+  <div class="year-head"><h2>{{ groups[g] }}</h2><span>{{ items|length }}</span></div>
+  <div class="partner-grid">{% for p in items %}<a class="pcard" href="{{ R }}partners/{{ p.slug }}.html"><span class="lg">{{ logo(p, R) }}</span><span><b>{{ p.name }}</b><small>{{ p.events|length }} {% if p.events|length == 1 %}activity{% else %}activities{% endif %} &middot; {{ p.years }}</small></span></a>{% endfor %}</div>
+</div></section>
+{% endfor %}
+<section class="section"><div class="wrap"><p class="note">Logos are the organisations' own images from their official pages. Where a logo has not been collected yet, a lettered badge stands in for it.</p></div></section>
+{% endblock %}

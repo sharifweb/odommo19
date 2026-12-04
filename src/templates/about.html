@@ -1,0 +1,43 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero %}
+{% block main %}
+{{ page_hero('About Odommo \'19', 'A youth-led, non-political, voluntary foundation, founded by three classmates on their school field in Gafargaon, Mymensingh, on 4 October 2018.', [(None,'About us')], R, img='od-y2018-street-school.jpg', bn=site.bn) }}
+<section class="section"><div class="wrap split">
+  <div class="prose reveal">
+    <span class="eyebrow">Our story</span><h2>"We had no money, no mentors, and very little idea what we were doing."</h2>
+    <p class="small" style="margin-top:-6px">MD Tayab Mridha, co-founder and Executive Director, May 2026</p>
+    <p>On 4 October 2018, a group of SSC 2019 candidates sat in a circle on the field of Gafargaon Islamia Government High School and chose a name: <b>Odommo '19</b>. Odommo (অদম্য) means indomitable, and '19 is their exam batch. Three classmates founded it, aged 15 and 16, with pocket money and a motto that is still on every banner: "{{ site.motto }}".</p>
+    <p>Within weeks they were teaching at a school for street children, handing out blankets and testing the blood groups of more than 400 people on Victory Day. Eight years later Odommo '19 Youth Foundation is registered with the Department of Youth Development, has 300+ volunteers in seven districts, works with 30+ partner organisations, and its Executive Director spoke for Bangladeshi youth at COP31.</p>
+    <p>We keep every programme small enough to do well and public enough to check: each activity on this website links to the original post.</p>
+  </div>
+  <div class="mosaic reveal">{% for m in mosaic %}<img src="{{ R }}assets/img/th/{{ m.file }}" alt="{{ m.alt }}" loading="lazy">{% endfor %}</div>
+</div></section>
+<section class="section alt"><div class="wrap">
+  <div class="grid-2">
+    <div class="box reveal"><h4>Mission</h4><p style="font-size:1.08rem;color:var(--navy)">{{ mission }}</p></div>
+    <div class="box reveal"><h4>Vision</h4><p style="font-size:1.08rem;color:var(--navy)">{{ vision }}</p></div>
+  </div>
+  <h3 class="mt">Core values</h3>
+  <div class="values">{% for v, t in values %}<div class="reveal"><b>{{ v }}</b><p>{{ t }}</p></div>{% endfor %}</div>
+  <div class="grid-2 mt">
+    <div class="box"><h4>Our approach</h4><ul>{% for a in approach %}<li>{{ a }}</li>{% endfor %}</ul></div>
+    <div class="box"><h4>Our focus</h4><ul>{% for a in focus %}<li>{{ a }}</li>{% endfor %}</ul></div>
+  </div>
+</div></section>
+<section class="section"><div class="wrap split" style="align-items:start">
+  <div><span class="eyebrow">Eight years in eight phases</span><h2>How we grew</h2>
+    <div class="story mt">{% for t, when, d in story %}<div class="it reveal" data-n="{{ loop.index }}"><b>{{ t }}</b><small>{{ when }}</small><p>{{ d }}</p></div>{% endfor %}</div></div>
+  <div><span class="eyebrow">Milestones</span><h2>Key dates</h2>
+    <dl class="mile mt">{% for d, t in milestones %}<dt>{{ d }}</dt><dd>{{ t }}</dd>{% endfor %}</dl>
+    <div class="box mt"><h4>Registration</h4><p>Registered youth organisation under the Department of Youth Development (যুব উন্নয়ন অধিদপ্তর), Government of Bangladesh. Registration No. <b>{{ site.reg }}</b>, dated 1 June 2024.</p><a class="link-arrow" href="{{ R }}events/{{ reg_slug }}.html">Read more</a></div>
+  </div>
+</div></section>
+<section class="section alt"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Leadership</span><h2>The people who lead Odommo</h2></div><p class="lead">An elected Executive Committee leads the foundation, with an Advisory Board of local educators and civic leaders, district coordinators and team leads.</p></div>
+  <div class="grid-2">{% for p in leaders %}<div class="person reveal"><div class="ph">{% if p.photo %}<img src="{{ R }}{{ p.photo }}" alt="{{ p.name }}">{% else %}{{ p.initials }}{% endif %}</div>
+    <div><h3>{{ p.name }}</h3><span class="role">{{ p.role }}</span><p>{{ p.bio }}</p>{% if p.url %}<a class="link-arrow" href="{{ p.url }}" target="_blank" rel="noopener">Personal website</a>{% endif %}</div></div>{% endfor %}</div>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Our wings</span><h2>Two specialised teams</h2></div></div>
+  <div class="grid-2">{% for w in wings %}<a class="box reveal" href="{{ w.url }}" target="_blank" rel="noopener" style="color:var(--ink)"><h4>Since {{ w.since }}</h4><h3>{{ w.name }}</h3>{% if w.bn %}<p class="bn small">{{ w.bn }}</p>{% endif %}<p>{{ w.text }}</p><span class="link-arrow">Facebook page</span></a>{% endfor %}</div>
+</div></section>
+{% endblock %}

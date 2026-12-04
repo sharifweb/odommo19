@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero, event_row, logo_tile %}
+{% block main %}
+{{ page_hero(p.title, None, [('programmes.html','Programmes'),(None, p.title)], R, img=p.cover, bn=p.bn,
+   tags='<span class="tag">' ~ sectors[p.s].name ~ '</span><span class="tag">' ~ p.years ~ '</span><span class="tag">' ~ p.events|length ~ ' events</span>') }}
+<section class="section"><div class="wrap split" style="align-items:start">
+  <div><span class="eyebrow">The story</span><p class="lead" style="color:var(--ink)">{{ p.summary }}</p>
+    <div class="numtiles">{% for n, l in p.nums %}<div><b>{{ n }}</b><span>{{ l }}</span></div>{% endfor %}</div></div>
+  <div class="mosaic">{% for ph in p.photos[:3] %}<img src="{{ R }}assets/img/th/{{ ph.file }}" alt="{{ ph.alt }}" data-full="{{ R }}assets/img/ph/{{ ph.file }}" data-cap="{{ ph.alt }}" loading="lazy" style="cursor:zoom-in">{% endfor %}</div>
+</div></section>
+{% if p.partner_objs %}<section class="section alt" style="padding:60px 0"><div class="wrap"><div class="head"><div><span class="eyebrow">With</span><h2>Partners in this programme</h2></div></div>
+  <div class="logo-wall">{% for x in p.partner_objs %}{{ logo_tile(x, R) }}{% endfor %}</div></div></section>{% endif %}
+<section class="section"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Step by step</span><h2>Every event in this programme</h2></div></div>
+  <div data-filter-list>{% for e in p.events %}{{ event_row(e, R, sectors, partners) }}{% endfor %}</div>
+  {% if p.photos|length > 3 %}<h3 class="mt">Photos</h3><div class="thumbs">{% for ph in p.photos[3:] %}<img src="{{ R }}assets/img/th/{{ ph.file }}" alt="{{ ph.alt }}" data-full="{{ R }}assets/img/ph/{{ ph.file }}" data-cap="{{ ph.alt }}" loading="lazy">{% endfor %}</div>{% endif %}
+</div></section>
+{% endblock %}

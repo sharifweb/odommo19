@@ -1,0 +1,18 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero, event_row, event_card %}
+{% block main %}
+{{ page_hero(y.year|string ~ ': ' ~ y.theme, y.lead, [('timeline.html','Year by year'),(None, y.year|string)], R, img=y.cover) }}
+<section class="section" style="padding-bottom:40px"><div class="wrap">
+  <div class="years">{% for o in years %}<a href="{{ R }}years/{{ o.year }}.html"{% if o.year == y.year %} class="on"{% endif %}><b>{{ o.year }}</b><span>{{ o.count }} entries</span></a>{% endfor %}</div>
+</div></section>
+{% if y.top %}<section class="section alt" style="padding-top:60px"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Highlights</span><h2>Top events of {{ y.year }}</h2></div><p class="lead">A few of the year's most visible activities. The full list of everything we documented in {{ y.year }} follows below.</p></div>
+  <div class="grid-3">{% for e in y.top %}{{ event_card(e, R, sectors) }}{% endfor %}</div>
+</div></section>{% endif %}
+<section class="section"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Full record</span><h2>Everything in {{ y.year }}</h2></div>
+  <div class="hbars" style="min-width:300px">{% for code, n in y.mix %}<div class="r"><span>{{ sectors[code].name }}</span><div><i style="width:{{ (n / y.mixmax * 100)|round }}%;background:{{ sectors[code].color }}"></i></div><b>{{ n }}</b></div>{% endfor %}</div></div>
+  <div class="filters"><button class="chip on" data-chip="s" data-v="all">All areas</button>{% for code, n in y.mix %}<button class="chip" data-chip="s" data-v="{{ code }}"><i style="background:{{ sectors[code].color }}"></i>{{ sectors[code].name }}</button>{% endfor %}</div>
+  <div data-filter-list>{% for e in y.events %}{{ event_row(e, R, sectors, partners) }}{% endfor %}</div>
+  <div class="pager">{% if y.prev %}<a href="{{ R }}years/{{ y.prev }}.html"><small>&larr; Earlier</small>{{ y.prev }}</a>{% else %}<span></span>{% endif %}{% if y.next %}<a class="next" href="{{ R }}years/{{ y.next }}.html"><small>Later &rarr;</small>{{ y.next }}</a>{% endif %}</div>
+</div></section>
+{% endblock %}

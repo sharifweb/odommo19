@@ -1,0 +1,43 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero, logo, event_card %}
+{% block main %}
+{{ page_hero(e.title, None, [('timeline.html','Year by year'),('years/' ~ e.year ~ '.html', e.year|string),(None, e.short_title)], R, img=(e.photos[0].file if e.photos else None), bn=e.bn,
+   tags='<span class="tag"><i style="background:' ~ sectors[e.sector].color ~ '"></i>' ~ sectors[e.sector].name ~ '</span><span class="tag">' ~ e.kind_name ~ '</span><span class="tag">' ~ e.date ~ '</span>') }}
+<section class="section"><div class="wrap ev-layout">
+  <article class="ev-main">
+    {% if e.photos %}
+    <div class="photo-main"><img src="{{ R }}assets/img/ph/{{ e.photos[0].file }}" alt="{{ e.photos[0].alt }}" data-full="{{ R }}assets/img/ph/{{ e.photos[0].file }}" data-cap="{{ e.photos[0].alt }}"></div>
+    {% endif %}
+    <span class="eyebrow">About this {{ e.kind_name|lower }}</span>
+    <p class="desc">{{ e.desc }}</p>
+    {% if e.nums %}<h3 class="mt">Impact and key numbers</h3>
+    <div class="numtiles">{% for n in e.nums %}<div><b>{{ n[0] }}</b><span>{{ n[1] }}</span></div>{% endfor %}</div>{% endif %}
+    {% if e.photos|length > 1 %}<h3 class="mt">Photos</h3>
+    <div class="thumbs">{% for p in e.photos[1:] %}<img src="{{ R }}assets/img/th/{{ p.file }}" alt="{{ p.alt }}" data-full="{{ R }}assets/img/ph/{{ p.file }}" data-cap="{{ p.alt }}" loading="lazy">{% endfor %}</div>{% endif %}
+    {% if not e.photos %}<p class="note">Photos of this {{ e.kind_name|lower }} are on the original Facebook post linked on this page.</p>{% endif %}
+    {% if e.programmes %}<h3 class="mt">Part of</h3><p>{% for p in e.programmes %}<a class="link-arrow" href="{{ R }}programmes/{{ p.slug }}.html">{{ p.title }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
+    <div class="pager">
+      {% if prev %}<a href="{{ R }}events/{{ prev.slug }}.html"><small>&larr; Earlier</small>{{ prev.title }}</a>{% else %}<span></span>{% endif %}
+      {% if next %}<a class="next" href="{{ R }}events/{{ next.slug }}.html"><small>Later &rarr;</small>{{ next.title }}</a>{% endif %}
+    </div>
+  </article>
+  <aside class="side">
+    {% if e.link %}<a class="fbbtn" href="{{ e.link }}" target="_blank" rel="noopener">{{ icons.fb|safe }} View the original Facebook post</a>{% endif %}
+    <div class="box"><h4>At a glance</h4>
+      <dl class="facts"><dt>Date</dt><dd>{{ e.date }}</dd>{% if e.place %}<dt>Place</dt><dd>{{ e.place }}</dd>{% endif %}
+      <dt>Area</dt><dd><a href="{{ R }}work/{{ sectors[e.sector].slug }}.html">{{ sectors[e.sector].name }}</a></dd><dt>Type</dt><dd>{{ e.kind_name }}</dd></dl></div>
+    <div class="box"><h4>{% if e.kind == 'recognition' %}Recipient{% else %}Organised by{% endif %}</h4>
+      <div class="org-list">
+        <a class="org" href="{{ R }}about.html"><span class="lg"><img src="{{ R }}assets/brand/odommo-mark.png" alt="Odommo '19 logo"></span><span><b>Odommo '19 Youth Foundation</b><small>{{ site.bn_short }}</small></span></a>
+        {% for p in e.wings %}<a class="org" href="{{ p.url }}" target="_blank" rel="noopener"><span class="lg"><img src="{{ R }}assets/brand/odommo-mark.png" alt=""></span><span><b>{{ p.name }}</b><small>Odommo wing</small></span></a>{% endfor %}
+      </div></div>
+    {% if e.ext %}<div class="box"><h4>{% if e.kind == 'recognition' %}Given by and with{% else %}Partners and co-organisers{% endif %}</h4>
+      <div class="org-list">{% for p, role in e.ext %}
+        <a class="org" href="{{ R }}partners/{{ p.slug }}.html"><span class="lg">{{ logo(p, R) }}</span><span><b>{{ p.name }}</b><small>{% if role %}{{ role[0]|upper }}{{ role[1:] }} &middot; {% endif %}{{ groups[p.group] }}</small></span></a>
+      {% endfor %}</div></div>{% endif %}
+  </aside>
+</div></section>
+{% if related %}<section class="section alt"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">More from {{ e.year }}</span><h2>Other events that year</h2></div><a class="link-arrow" href="{{ R }}years/{{ e.year }}.html">All of {{ e.year }}</a></div>
+  <div class="grid-3">{% for r in related %}{{ event_card(r, R, sectors) }}{% endfor %}</div>
+</div></section>{% endif %}
+{% endblock %}

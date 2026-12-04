@@ -1,0 +1,24 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero, event_row %}
+{% block main %}
+{{ page_hero(h_title, h_lead, crumbs, R, img=h_img, bn=h_bn) }}
+{% if intro %}<section class="section" style="padding-bottom:0"><div class="wrap">{{ intro|safe }}</div></section>{% endif %}
+<section class="section"><div class="wrap">
+  {% if show_filters %}
+  <input class="search" type="search" placeholder="Search events, places, partners..." aria-label="Search events">
+  <div class="filters"><button class="chip on" data-chip="s" data-v="all">All areas</button>{% for code, s in sectors.items() %}<button class="chip" data-chip="s" data-v="{{ code }}"><i style="background:{{ s.color }}"></i>{{ s.name }}</button>{% endfor %}</div>
+  {% if year_chips %}<div class="filters"><button class="chip on" data-chip="y" data-v="all">All years</button>{% for y in year_chips %}<button class="chip" data-chip="y" data-v="{{ y }}">{{ y }}</button>{% endfor %}</div>{% endif %}
+  <p class="small">Showing <b data-count>{{ events|length }}</b> of {{ events|length }}</p>
+  {% endif %}
+  <div data-filter-list>
+  {% if group_by_year %}
+    {% for y, evs in blocks %}
+    <div class="year-block" data-yearblock><div class="year-head"><h2><a href="{{ R }}years/{{ y }}.html">{{ y }}</a></h2><span>{{ evs|length }} entries</span></div>
+      {% for e in evs %}{{ event_row(e, R, sectors, partners) }}{% endfor %}</div>
+    {% endfor %}
+  {% else %}
+    {% for e in events %}{{ event_row(e, R, sectors, partners) }}{% endfor %}
+  {% endif %}
+  </div>
+  {% if outro %}{{ outro|safe }}{% endif %}
+</div></section>
+{% endblock %}
