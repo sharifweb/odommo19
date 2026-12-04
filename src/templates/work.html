@@ -5,7 +5,7 @@
   <div class="grid-3">
   {% for code, s in sectors.items() %}
     <a class="sector-card reveal" href="{{ R }}work/{{ s.slug }}.html"><img src="{{ R }}assets/img/th/{{ s.cover }}" alt="{{ s.name }}" loading="lazy">
-      <div class="body"><h3>{{ s.name }}</h3><p>{{ s.short }}</p><span class="count">{{ s.count }} entries</span></div></a>
+      <div class="body"><h3>{{ s.name }}</h3><p>{{ s.short }}</p></div></a>
   {% endfor %}
   </div>
 </div></section>

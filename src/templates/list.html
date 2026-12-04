@@ -12,7 +12,7 @@
   <div data-filter-list>
   {% if group_by_year %}
     {% for y, evs in blocks %}
-    <div class="year-block" data-yearblock><div class="year-head"><h2><a href="{{ R }}years/{{ y }}.html">{{ y }}</a></h2><span>{{ evs|length }} entries</span></div>
+    <div class="year-block" data-yearblock><div class="year-head"><h2><a href="{{ R }}years/{{ y }}.html">{{ y }}</a></h2></div>
       {% for e in evs %}{{ event_row(e, R, sectors, partners) }}{% endfor %}</div>
     {% endfor %}
   {% else %}

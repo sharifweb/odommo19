@@ -2,7 +2,7 @@
 {% block main %}
 {{ page_hero(y.year|string ~ ': ' ~ y.theme, y.lead, [('timeline.html','Year by year'),(None, y.year|string)], R, img=y.cover) }}
 <section class="section" style="padding-bottom:40px"><div class="wrap">
-  <div class="years">{% for o in years %}<a href="{{ R }}years/{{ o.year }}.html"{% if o.year == y.year %} class="on"{% endif %}><b>{{ o.year }}</b><span>{{ o.count }} entries</span></a>{% endfor %}</div>
+  <div class="years">{% for o in years %}<a href="{{ R }}years/{{ o.year }}.html"{% if o.year == y.year %} class="on"{% endif %}><b>{{ o.year }}</b></a>{% endfor %}</div>
 </div></section>
 {% if y.top %}<section class="section alt" style="padding-top:60px"><div class="wrap">
   <div class="head"><div><span class="eyebrow">Highlights</span><h2>Top events of {{ y.year }}</h2></div><p class="lead">A few of the year's most visible activities. The full list of everything we documented in {{ y.year }} follows below.</p></div>
