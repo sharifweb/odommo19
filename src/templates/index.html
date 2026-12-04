@@ -1,0 +1,88 @@
+{% extends "base.html" %}{% from "macros.html" import event_card, logo_tile, logo %}
+{% block main %}
+<section class="hero">
+  <div class="slides">{% for h in hero %}<img src="{{ R }}assets/img/ph/{{ h.file }}" alt="{{ h.alt }}" data-cap="{{ h.cap }}"{% if loop.first %} class="on"{% else %} loading="lazy"{% endif %}>{% endfor %}</div>
+  <div class="wrap">
+    <a class="award-pill" href="{{ R }}impact.html#awards"><b>2026</b> Iris Prize STEM Prize &middot; Global Runner-Up</a>
+    <div class="bn-title">{{ site.bn_short }}</div>
+    <h1>Indomitable youth, building a <em>fairer and greener</em> Bangladesh.</h1>
+    <p class="sub">Three classmates started Odommo '19 on their school field in Gafargaon in 2018 with pocket money and a promise to help. Today 300+ young volunteers in 7 districts run libraries, climate campaigns, health and relief work, and speak for Bangladeshi youth on the global stage.</p>
+    <div class="ctas"><a class="btn btn-green" href="{{ R }}programmes.html">See our programmes</a><a class="btn btn-ghost" href="{{ R }}timeline.html">Our journey, year by year</a></div>
+  </div>
+  <div class="dots">{% for h in hero %}<button aria-label="Photo {{ loop.index }}"{% if loop.first %} class="on"{% endif %}></button>{% endfor %}</div>
+  <div class="caption">{{ hero[0].cap }}</div>
+</section>
+
+<section class="stats"><div class="wrap"><div class="grid">
+  {% for n, l, s in stats %}<div class="stat"><b data-n="{{ n }}">{{ n }}</b><span>{{ l }}</span></div>{% endfor %}
+</div></div></section>
+
+<section class="section"><div class="wrap split">
+  <div class="reveal">
+    <span class="eyebrow">Who we are</span>
+    <h2>From a school field to the UN climate conference</h2>
+    <p class="lead">Odommo (অদম্য) means <b>indomitable</b>. '19 is the SSC batch of the classmates who founded it on 4 October 2018. What began with blankets and a free blood-grouping camp in one upazila is now a registered youth foundation that runs a mobile library, menstrual-health and climate programmes, and hosted its own side event at COP31.</p>
+    <div class="mv"><div><b>Our mission</b><p>{{ mission }}</p></div><div><b>Our vision</b><p>{{ vision }}</p></div></div>
+    <a class="btn btn-line" href="{{ R }}about.html">More about us</a>
+  </div>
+  <div class="mosaic reveal">{% for m in mosaic %}<img src="{{ R }}assets/img/th/{{ m.file }}" alt="{{ m.alt }}" loading="lazy">{% endfor %}</div>
+</div></section>
+
+<section class="section alt"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Top projects</span><h2>Our flagship programmes</h2></div><p class="lead">The programmes we are proudest of, each with its full story, numbers and every event linked to the original post.</p></div>
+  {% set f = top[0] %}
+  <div class="feature reveal">
+    <div class="img"><img src="{{ R }}assets/img/ph/{{ f.cover }}" alt="{{ f.title }}" loading="lazy"></div>
+    <div class="body">
+      <span class="eyebrow">Iris Prize 2026 &middot; Global Runner-Up</span>
+      <h3>{{ f.title }}</h3>
+      <p>{{ f.summary }}</p>
+      <div class="nums">{% for n, l in f.nums[:3] %}<div><b>{{ n }}</b><span>{{ l }}</span></div>{% endfor %}</div>
+      <a class="btn btn-green" href="{{ R }}programmes/{{ f.slug }}.html">Read the full story</a>
+    </div>
+  </div>
+  <div class="grid-3">
+  {% for p in top[1:] %}
+    <a class="card reveal" href="{{ R }}programmes/{{ p.slug }}.html">
+      <div class="img"><img src="{{ R }}assets/img/th/{{ p.cover }}" alt="{{ p.title }}" loading="lazy"><span class="tag"><i style="background:{{ sectors[p.s].color }}"></i>{{ sectors[p.s].name }}</span></div>
+      <div class="body"><h3>{{ p.title }}</h3>{% if p.bn %}<div class="bn small">{{ p.bn }}</div>{% endif %}<p>{{ p.short }}</p>
+      <div class="mini-nums">{% for n, l in p.nums[:2] %}<span><b>{{ n }}</b> {{ l }}</span>{% endfor %}</div><span class="more">{{ p.events|length }} events &middot; Read more</span></div>
+    </a>
+  {% endfor %}
+  </div>
+  <p class="center mt"><a class="btn btn-primary" href="{{ R }}programmes.html">All programmes</a></p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">What we do</span><h2>Six areas of work</h2></div><p class="lead">Every activity we have documented since 2018 belongs to one of these areas. Open one to see all of its events.</p></div>
+  <div class="grid-3">
+  {% for code in ['CLI','EDU','HEA','HUM','YLC','CIV'] %}{% set s = sectors[code] %}
+    <a class="sector-card reveal" href="{{ R }}work/{{ s.slug }}.html"><img src="{{ R }}assets/img/th/{{ s.cover }}" alt="{{ s.name }}" loading="lazy">
+      <div class="body"><h3>{{ s.name }}</h3><p>{{ s.short }}</p><span class="count">{{ s.count }} documented activities</span></div></a>
+  {% endfor %}
+  </div>
+</div></section>
+
+<section class="section alt"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Partners</span><h2>Working with national and international partners</h2></div><p class="lead">We have 30+ partner organisations, and {{ partner_count }} organisations have joined at least one of our activities: UN agencies, international NGOs, national networks, government offices, libraries, schools and publishers.</p></div>
+</div>
+  <div class="marquee"><div class="track">{% for p in strip1 + strip1 %}{{ logo_tile(p, R) }}{% endfor %}</div></div>
+  <div class="marquee reverse" style="margin-top:14px"><div class="track">{% for p in strip2 + strip2 %}{{ logo_tile(p, R) }}{% endfor %}</div></div>
+  <div class="wrap"><p class="center mt"><a class="btn btn-line" href="{{ R }}partners.html">See all partners</a></p></div>
+</section>
+
+<section class="section dark"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Our journey</span><h2>Eight years, year by year</h2></div><p class="lead">Pick a year to see the main events, the numbers behind them and a link to every original post.</p></div>
+  <div class="years">{% for y in years %}<a href="{{ R }}years/{{ y.year }}.html"><b>{{ y.year }}</b><span>{{ y.count }} entries</span></a>{% endfor %}</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Latest</span><h2>Recent highlights</h2></div><a class="link-arrow" href="{{ R }}events.html">All {{ total }} events</a></div>
+  <div class="grid-3">{% for e in latest %}{{ event_card(e, R, sectors) }}{% endfor %}</div>
+</div></section>
+
+<section class="section alt" style="padding-top:0;background:#fff"><div class="wrap">
+  <div class="cta reveal"><div><h2>Join the movement</h2><p>Volunteer with a team near you, partner with us on a programme, or support the library and climate work. We reply to every message.</p></div>
+  <div class="acts"><a class="btn btn-green" href="{{ R }}contact.html">Get involved</a><a class="btn btn-ghost" href="{{ site.fb }}" target="_blank" rel="noopener">Follow on Facebook</a></div></div>
+</div></section>
+{% endblock %}

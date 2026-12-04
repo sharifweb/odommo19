@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero %}
+{% block main %}
+{{ page_hero('Gallery', photos|length ~ ' photos from our programmes, 2018 to 2026. Click a photo to enlarge it and open its event.', [(None,'Gallery')], R, img='pw-10-street-drama.jpg') }}
+<section class="section"><div class="wrap">
+  <div class="filters"><button class="chip on" data-chip="y" data-v="all">All years</button>{% for y in year_list %}<button class="chip" data-chip="y" data-v="{{ y }}">{{ y }}</button>{% endfor %}</div>
+  <div class="gallery" data-filter-list>{% for ph in photos %}<figure data-item data-s="{{ ph.s }}" data-y="{{ ph.y }}" data-text=""><img src="{{ R }}assets/img/th/{{ ph.file }}" alt="{{ ph.alt }}" data-full="{{ R }}assets/img/ph/{{ ph.file }}" data-cap="{{ ph.title }} ({{ ph.date }})" data-href="{{ R }}events/{{ ph.slug }}.html" loading="lazy"><figcaption>{{ ph.title }}</figcaption></figure>{% endfor %}</div>
+</div></section>
+{% endblock %}

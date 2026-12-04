@@ -1,0 +1,48 @@
+{% macro logo(p, R, cls='') -%}
+{%- if p.logo -%}<img src="{{ R }}assets/logos/{{ p.logo }}" alt="{{ p.name }} logo" loading="lazy">
+{%- else -%}<span class="wordmark {{ cls }}" style="background:{{ p.color }}" aria-hidden="true">{{ p.initials }}</span>{%- endif -%}
+{%- endmacro %}
+
+{% macro sector_tag(e, sectors) -%}
+<span class="tag"><i style="background:{{ sectors[e.sector].color }}"></i>{{ sectors[e.sector].name }}</span>
+{%- endmacro %}
+
+{% macro event_card(e, R, sectors) -%}
+<a class="card reveal" href="{{ R }}events/{{ e.slug }}.html">
+  <div class="img">{% if e.photos %}<img src="{{ R }}assets/img/th/{{ e.photos[0].file }}" alt="{{ e.photos[0].alt }}" loading="lazy">{% else %}<div class="noimg" style="background:{{ sectors[e.sector].color }}"><div><img src="{{ R }}assets/brand/odommo-mark.png" alt="">{{ sectors[e.sector].name }}</div></div>{% endif %}{{ sector_tag(e, sectors) }}</div>
+  <div class="body">
+    <div class="meta"><span>{{ e.date }}</span>{% if e.place %}<span>&middot; {{ e.place_short }}</span>{% endif %}</div>
+    <h3>{{ e.title }}</h3>
+    <p>{{ e.teaser }}</p>
+    {% if e.nums %}<div class="mini-nums">{% for n in e.nums[:2] %}<span><b>{{ n[0] }}</b> {{ n[1] }}</span>{% endfor %}</div>{% endif %}
+    <span class="more">Read more</span>
+  </div>
+</a>
+{%- endmacro %}
+
+{% macro event_row(e, R, sectors, partners) -%}
+<a class="ev-row" href="{{ R }}events/{{ e.slug }}.html" data-item data-s="{{ e.sector }}" data-y="{{ e.year }}" data-text="{{ e.search }}">
+  <div class="img">{% if e.photos %}<img src="{{ R }}assets/img/th/{{ e.photos[0].file }}" alt="{{ e.photos[0].alt }}" loading="lazy">{% else %}<div class="noimg" style="background:{{ sectors[e.sector].color }}"><div><img src="{{ R }}assets/brand/odommo-mark.png" alt="">{{ e.kind_name }}</div></div>{% endif %}</div>
+  <div class="body">
+    <div class="meta">{{ sector_tag(e, sectors) }}<span class="small">{{ e.date }}{% if e.place %} &middot; {{ e.place_short }}{% endif %}</span></div>
+    <h3>{{ e.title }}{% if e.bn %} <span class="bn" style="color:var(--muted);font-weight:500">({{ e.bn }})</span>{% endif %}</h3>
+    <p>{{ e.teaser }}</p>
+    {% if e.nums %}<div class="mini-nums">{% for n in e.nums[:3] %}<span><b>{{ n[0] }}</b> {{ n[1] }}</span>{% endfor %}</div>{% endif %}
+    {% if e.partners %}<div class="partners-mini">{% for slug, role in e.partners[:8] %}{% set p = partners[slug] %}<span title="{{ p.name }}">{{ logo(p, R) }}</span>{% endfor %}{% if e.partners|length > 8 %}<span class="small">+{{ e.partners|length - 8 }}</span>{% endif %}</div>{% endif %}
+  </div>
+</a>
+{%- endmacro %}
+
+{% macro logo_tile(p, R) -%}
+<a class="logo-tile" href="{{ R }}partners/{{ p.slug }}.html" title="{{ p.name }}">{{ logo(p, R) }}<span>{{ p.name }}</span></a>
+{%- endmacro %}
+
+{% macro page_hero(title, lead, crumbs, R, img=None, bn=None, tags=None) -%}
+<section class="page-hero">{% if img %}<img class="bg" src="{{ R }}assets/img/ph/{{ img }}" alt="">{% endif %}<div class="wrap">
+  <div class="crumbs"><a href="{{ R }}index.html">Home</a>{% for href, label in crumbs %} / {% if href %}<a href="{{ R }}{{ href }}">{{ label }}</a>{% else %}{{ label }}{% endif %}{% endfor %}</div>
+  <h1>{{ title }}</h1>
+  {% if bn %}<span class="bn">{{ bn }}</span>{% endif %}
+  {% if lead %}<p class="lead">{{ lead }}</p>{% endif %}
+  {% if tags %}<div class="tags">{{ tags|safe }}</div>{% endif %}
+</div></section>
+{%- endmacro %}

@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero %}
+{% block main %}
+{{ page_hero('Focus areas', 'Our approach is capacity building, movement building and equal participation. Our focus is climate action, SRHR, quality and equality education, and youth empowerment.', [(None,'Focus areas')], R, img='od-y2025-jamalpur-schools.jpg') }}
+<section class="section"><div class="wrap">
+  <div class="grid-3">
+  {% for code, s in sectors.items() %}
+    <a class="sector-card reveal" href="{{ R }}work/{{ s.slug }}.html"><img src="{{ R }}assets/img/th/{{ s.cover }}" alt="{{ s.name }}" loading="lazy">
+      <div class="body"><h3>{{ s.name }}</h3><p>{{ s.short }}</p><span class="count">{{ s.count }} entries</span></div></a>
+  {% endfor %}
+  </div>
+</div></section>
+<section class="section alt"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">In numbers</span><h2>Documented activity by area</h2></div></div>
+  <div class="hbars">{% for code, s in sectors.items() %}<div class="r"><span>{{ s.name }}</span><div><i style="width:{{ (s.count / smax * 100)|round }}%;background:{{ s.color }}"></i></div><b>{{ s.count }}</b></div>{% endfor %}</div>
+</div></section>
+{% endblock %}

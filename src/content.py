@@ -1,0 +1,200 @@
+"""Hand-written content for the Odommo '19 website (taken from portfolio v4 and the master document; verified figures only)."""
+
+ORG = {
+    "name": "Odommo '19 Youth Foundation",
+    "short": "Odommo '19",
+    "bn": "অদম্য '১৯ ইয়ুথ ফাউন্ডেশন",
+    "bn_short": "অদম্য উনিশ",
+    "founded": "4 October 2018",
+    "motto": "Our Pleasure To Help You",
+    "reg": "Moy-147/Gafar-006",
+    "email": "odommo.19@gmail.com",
+    "address": "257 Mohila College Road, Gafargaon, Mymensingh-2230, Bangladesh",
+    "fb": "https://www.facebook.com/odommo.19",
+    "fb_pathagar": "https://www.facebook.com/odommo19.pathagar",
+    "fb_climate": "https://www.facebook.com/odommo19.climate",
+}
+
+MISSION = ("To empower adolescents and youth across Bangladesh with the knowledge, skills, and opportunities to lead healthy, "
+           "informed lives, advocate for their rights, and actively contribute to building a just, equitable, and sustainable future.")
+VISION = ("An irrepressible generation of young Bangladeshi leaders driving positive social and environmental transformation "
+          "within their communities and beyond.")
+VALUES = [("Irrepressible Spirit", "We keep going when it is hard, as our name promises."),
+          ("Inclusivity", "Every young person, school and community is welcome."),
+          ("Courage", "We speak up for children, women and the climate."),
+          ("Collaboration", "We work with partners, local to global."),
+          ("Empathy", "We start from the needs of the people we serve."),
+          ("Accountability", "We report what we do, with proof.")]
+APPROACH = ["Capacity Building", "Movement Building", "Equal Participation"]
+FOCUS = ["Climate Action", "Sexual and Reproductive Health and Rights (SRHR)", "Quality and Equality Education", "Youth Empowerment"]
+
+# Verified headline numbers (source in brackets for the impact page)
+STATS = [
+    ("2018", "founded on a school field in Gafargaon", "Founding post, 10 Oct 2018"),
+    ("300+", "volunteers", "Annual Report 2024-25; portfolio Oct 2026"),
+    ("7", "districts with volunteer teams", "Annual Report 2024-25"),
+    ("160+", "events and projects documented", "This website's catalogue, each linked to its post"),
+    ("30+", "partner organisations", "Annual Report 2024-25"),
+    ("5,000+", "books exchanged (2024-25)", "Annual Report 2024-25"),
+]
+IMPACT = [
+    ("300+", "volunteers across 7 districts", "Annual Report 2024-25; portfolio Oct 2026"),
+    ("15", "districts with documented activity", "Event catalogue on this site"),
+    ("~2,500", "people reached by climate sessions and campaigns", "Portfolio Oct 2026"),
+    ("5,000+", "books exchanged through Book Exchange Festivals (2024-25)", "Annual Report 2024-25"),
+    ("350+", "girls reached with menstrual-health kits (2024-25)", "Annual Report 2024-25"),
+    ("~2,000", "female students covered by the Pad Bank", "Dainik Sokaler Somoy, Jan 2022"),
+    ("350+", "trees planted in 5 districts", "Annual Report 2024-25"),
+    ("400+", "people tested at the first free blood-grouping camp", "16 Dec 2018"),
+    ("~3,000", "students reached by 'Awareness Will Stop Violence' in 8 unions", "Facebook post, Feb 2023"),
+    ("5 + 3", "model plastic-free tea stalls and grocery shops", "Facebook posts, Jan and Apr 2026"),
+    ("88.5%", "of surveyed citizens ready to bring their own bag", "Citizen survey, 2026"),
+    ("1 of 1,301", "Iris Prize 2026 STEM Prize Global Runner-Up, 108 countries", "The Iris Project, Nov 2026"),
+]
+
+STORY = [
+    ("Founding", "Oct to Dec 2018", "Membership forms, a first lesson at a school for street children, a public declaration of political neutrality, about 100 blankets and a free blood-grouping camp for 400+ people on Victory Day."),
+    ("Establishment", "2019", "The Wall of Humanity (মানবতার দেয়াল), the first school quiz contests, iftar for madrasa students and recurring winter drives."),
+    ("COVID-19 response", "2020", "Food aid and Eid gifts during lockdown, online health sessions and the Self Development Fest 2020."),
+    ("Consolidation", "2021 to 2022", "The Pad Bank, recurring programmes in seasons, the Mymensingh unit, Odommo '19 Pathagar, the Mobile Library and the first climate strikes."),
+    ("Diversification", "2023", "School libraries, women entrepreneurs, menstrual health in tea gardens and Book Exchange Festivals in Mymensingh and Kishoreganj."),
+    ("Transition", "2024", "Renamed Odommo '19 Youth Foundation, government registration, book festivals in Rangpur and Rajshahi and national climate partnerships."),
+    ("National scale-up", "2025", "ActionAid GOLD partner, a Jamalpur committee, Youth COP, Plan International's Equality Award and the Sankipara plastic-free market."),
+    ("The global stage", "2026", "Plastic-Free Mymensingh: model shops, the Planet vs Plastic exhibition and a city memorandum; LCOY co-lead, the Iris Prize and a COP31 side event."),
+]
+
+MILESTONES = [
+    ("4 Oct 2018", "Founded on the Gafargaon Islamia Govt. High School field."),
+    ("16 Dec 2018", "First Free Blood Grouping Campaign: 400+ people tested."),
+    ("Jan 2022", "Mymensingh Sadar unit opens, the first branch outside Gafargaon."),
+    ("1 Sep 2022", "The Mobile Library starts its weekly rounds."),
+    ("2 Feb 2024", "Renamed Odommo '19 Youth Foundation."),
+    ("1 Jun 2024", "Registered with the Department of Youth Development (Reg. No. Moy-147/Gafar-006)."),
+    ("Apr 2025", "Jamalpur district committee formed."),
+    ("May 2025", "Partner of ActionAid Bangladesh's GOLD programme; Equality Award 2024 from Plan International Bangladesh."),
+    ("Jul 2025", "Mobile Library wins 3rd prize nationally, Oitijjhya Book Influencer Award 2024."),
+    ("Nov 2026", "Iris Prize 2026 Global Runner-Up; Odommo co-hosts a side event at COP31, Antalya."),
+]
+
+LEADERS = [
+    {"name": "Md. Shariful Islam", "role": "Co-founder and Chairman", "photo": "assets/img/people/shariful-islam.jpg",
+     "url": "https://www.sharifulislam.me",
+     "bio": "Co-founded Odommo '19 on the school field in 2018 and has led it as Chairman. Lecturer in Information Technology and "
+            "Management at Daffodil International University, Head of Delegation for Bangladesh at the COP30 Simulation, and "
+            "an exchange alumnus of UMBC (USA) and Mälardalen University (Sweden)."},
+    {"name": "MD Tayab Mridha", "role": "Co-founder and Executive Director", "photo": None, "url": None,
+     "bio": "Co-founded Odommo '19 and leads its programmes as Executive Director. COP31 delegate (Antalya, 2026), Co-Lead for "
+            "Strategy and Resource Mobilization at LCOY Bangladesh 2026, and among the top 20 of 1,500 for VSO Bangladesh's "
+            "National Volunteer Award 2023."},
+]
+
+WINGS = [
+    {"name": "Odommo '19 Pathagar", "bn": "অদম্য '১৯ পাঠাগার", "url": ORG["fb_pathagar"], "since": "Aug 2022",
+     "text": "The reading wing: a permanent library in Tekpara, the weekly Mobile Library van, school libraries and the Book Exchange Festival."},
+    {"name": "Odommo '19 for Climate Movement", "bn": None, "url": ORG["fb_climate"], "since": "Aug 2022",
+     "text": "The climate wing: climate classes in schools, the Global Climate Strike every year since 2022, art and debate contests, and tree planting."},
+]
+
+SECTOR_TEXT = {
+    "CLI": ("Climate strikes every year since 2022, climate classes in schools, Run4Climate, tree planting in five districts, Youth COP "
+            "and LCOY partnerships, and the Plastic-Free Mymensingh movement that won the Iris Prize 2026."),
+    "EDU": ("Odommo '19 Pathagar, a weekly Mobile Library run by schoolboys, school libraries for book-deprived schools (including a "
+            "hill school in Bandarban), and the Book Exchange Festival that travelled to eight cities."),
+    "HEA": ("Menstrual-health education and free re-usable pads for school girls and tea-garden workers through the Pad Bank and "
+            "Mahiyoshir Surokshay Odommo (মহীয়সীর সুরক্ষায় অদম্য), free blood grouping, a mask campaign and the Zero Malnutrition project."),
+    "HUM": ("Winter clothes in five seasons of Ushnotar Chhoya (উষ্ণতার ছোঁয়া), food aid in the COVID-19 lockdowns, iftar for madrasa "
+            "and orphanage students, Eid for street children, and flood relief for Sylhet and Sunamganj in 2022."),
+    "YLC": ("Trainings on climate action, plastic-free movements and leadership; members selected for national and international "
+            "fellowships; Odommo as youth partner of national policy summits; leadership training for Indigenous youth in Birishiri."),
+    "CIV": ("Campaigns against violence on women, child rights rallies, Independence and Victory Day programmes, wall murals, "
+            "story sessions, and the 2026 Youth Manifesto for a Green City."),
+    "ORG": "How a school-field promise in 2018 became a registered youth foundation with teams in seven districts.",
+    "REC": "Awards and honours for Odommo '19 and for the members who carry its work.",
+}
+
+# Flagship programmes: slug, title, bn, sector, summary, list of catalogue indexes, cover photo, key numbers
+PROGRAMMES = [
+    {"slug": "zero-plastic-movement", "title": "Zero Plastic Movement: City to River", "bn": "প্লাস্টিকমুক্ত ময়মনসিংহ", "s": "CLI",
+     "cover": "pw-12-human-chain.jpg",
+     "summary": "Mymensingh sits on the Old Brahmaputra, and single-use plastic from its markets, tea stalls and parks flows into the river. "
+                "From mid-2025, with ActionAid Bangladesh's GOLD programme and later The Asia Foundation's PERI programme (funded by FCDO), "
+                "Odommo's Mymensingh team turned the problem into a city-wide youth movement: awareness, a plastic-free market, model "
+                "shops, street drama, an art exhibition, a youth manifesto and a memorandum to the City Corporation. The project was named "
+                "Global Runner-Up of the Iris Prize 2026 STEM Prize from 1,301 applications in 108 countries.",
+     "nums": [("5", "model plastic-free tea stalls"), ("3", "model grocery shops"), ("10", "street-drama shows"), ("100+", "artworks exhibited"), ("88.5%", "citizens ready to bring own bag"), ("1,301", "Iris Prize applications; we were Global Runner-Up")],
+     "ids": [141, 143, 145, 147, 152, 155, 157, 158, 159, 160, 161, 162, 165, 168, 169]},
+    {"slug": "pathagar-and-mobile-library", "title": "Odommo '19 Pathagar and the Mobile Library", "bn": "অদম্য '১৯ পাঠাগার ও ভ্রাম্যমাণ পাঠাগার", "s": "EDU",
+     "cover": "2022-mobile-library.jpg",
+     "summary": "A permanent library in Tekpara and a book van that two schoolboys pedal to readers' doorsteps every week since 1 September 2022. "
+                "The van was built and painted by the volunteers themselves. The Mobile Library won third prize nationally in the "
+                "Oitijjhya Book Influencer Award 2024, and school libraries now reach book-deprived schools as far as Bandarban.",
+     "nums": [("1 Sep 2022", "Mobile Library launched"), ("3rd", "Oitijjhya Book Influencer Award 2024"), ("321", "books from Room to Read")],
+     "ids": [46, 51, 66, 74, 82, 93, 94, 95, 113, 144]},
+    {"slug": "book-exchange-festival", "title": "Book Exchange Festival", "bn": "বই বিনিময় উৎসব", "s": "EDU",
+     "cover": "od-y2023-book-exchange.jpg",
+     "summary": "Bring a book you have read, take one you have not. Starting in Gafargaon in January 2023, the festival travelled to "
+                "Mymensingh, Kishoreganj, Rangpur, Rajshahi, Saidpur, Dinajpur and Panchagarh with local libraries, publishers and "
+                "student groups. More than 5,000 books changed hands in 2024-25 alone.",
+     "nums": [("8", "cities"), ("5,000+", "books exchanged in 2024-25"), ("~800", "students in Rangpur and Saidpur (2025)")],
+     "ids": [92, 109, 110, 115, 117, 118, 129, 135, 156]},
+    {"slug": "menstrual-health", "title": "Pad Bank and Mahiyoshir Surokshay Odommo", "bn": "মহীয়সীর সুরক্ষায় অদম্য", "s": "HEA",
+     "cover": "od-menstrual-health.jpg",
+     "summary": "Breaking the silence on periods. The Pad Bank (from 2020) gave school girls free sanitary pads, and Mahiyoshir Surokshay "
+                "Odommo (from 2022) brings re-usable pads and sessions with doctors and health workers to school girls, Indigenous "
+                "communities in Bandarban and tea-garden workers, later with Plan International Bangladesh.",
+     "nums": [("~2,000", "female students covered by the Pad Bank (press, 2022)"), ("350+", "girls reached with kits (2024-25)"), ("2024", "Equality Award, Plan International Bangladesh")],
+     "ids": [39, 40, 62, 70, 85, 94, 105, 138, 146]},
+    {"slug": "global-climate-strike", "title": "Global Climate Strike", "bn": "গ্লোবাল ক্লাইমেট স্ট্রাইক", "s": "CLI",
+     "cover": "od-y2026-climate-strike.jpg",
+     "summary": "Every year since 2022 Odommo's young people have joined the Global Climate Strike, first in Gafargaon and later in "
+                "Dhaka, Mymensingh and Jamalpur, with Fridays For Future Bangladesh, Brighters, Global Platform Bangladesh and ActionAid "
+                "Bangladesh. In November 2025 the strike ran in four districts on one day.",
+     "nums": [("5", "years in a row"), ("4", "districts on one day (Nov 2025)"), ("33", "organisations at the Dhaka strike, Apr 2025")],
+     "ids": [84, 99, 136, 154, 164]},
+    {"slug": "climate-diplomacy", "title": "Youth COP, LCOY and COP31", "bn": None, "s": "CLI",
+     "cover": "pw-29-lcoy-2026.jpg",
+     "summary": "From outreach partner of Bangladesh Youth COP 2024 to co-lead of LCOY Bangladesh 2026, which handed the National Youth "
+                "Climate Position to the government, and a side event of our own in the Blue Zone of COP31 in Antalya on climate migration.",
+     "nums": [("~300", "youth at LCOY Bangladesh 2026"), ("1", "side event hosted at COP31")],
+     "ids": [91, 123, 125, 140, 166, 170, 171]},
+    {"slug": "climate-education", "title": "Climate education in schools", "bn": None, "s": "CLI",
+     "cover": "od-y2025-jamalpur-schools.jpg",
+     "summary": "Climate classes, debates, art contests and renewable-energy campaigns that bring the climate conversation into "
+                "classrooms in Gafargaon, Mymensingh and Jamalpur.",
+     "nums": [("90+", "students in 2 Jamalpur schools (2025)")],
+     "ids": [87, 106, 107, 119, 120, 133, 134, 149, 151]},
+    {"slug": "ushnotar-chhoya", "title": "Ushnotar Chhoya: winter warmth", "bn": "উষ্ণতার ছোঁয়া", "s": "HUM",
+     "cover": "od-winter-clothes.jpg",
+     "summary": "Five winters of collecting, washing, ironing and packing warm clothes for people who sleep in the cold, from Gafargaon "
+                "to Bhurungamari in Kurigram on the northern border.",
+     "nums": [("5", "seasons"), ("~400", "garments in 2021"), ("~300", "people in Kurigram (2022)")],
+     "ids": [3, 30, 43, 44, 67, 68, 90]},
+    {"slug": "ramadan-and-eid", "title": "Ramzaner Khushi and Eid for children", "bn": "রমজানের খুশি", "s": "HUM",
+     "cover": "2021-slide4-iftar-swabolombi.jpg",
+     "summary": "Iftar for madrasa and orphanage students in every Ramadan from 2019 to 2023, and Eid clothes, gifts and festivals for children "
+                "who would otherwise go without.",
+     "nums": [("4", "Ramadan seasons"), ("120", "students fed (2021)")],
+     "ids": [13, 15, 35, 53, 58, 75, 101, 103]},
+    {"slug": "blood-grouping", "title": "Free Blood Grouping", "bn": "ফ্রি ব্লাড গ্রুপিং", "s": "HEA",
+     "cover": "2018-12-blood-grouping-banner.jpg",
+     "summary": "Odommo's first big public programme: free blood-group testing on Victory Day 2018, repeated in 2019, so that people "
+                "know their group when a donor is needed.",
+     "nums": [("400+", "people tested on 16 Dec 2018"), ("3", "seasons")],
+     "ids": [4, 11, 26, 32]},
+]
+TOP_PROGRAMMES = ["zero-plastic-movement", "pathagar-and-mobile-library", "book-exchange-festival", "menstrual-health",
+                  "global-climate-strike", "climate-diplomacy", "ushnotar-chhoya"]
+
+AWARDS = [
+    ("2026", "Iris Prize 2026, STEM Prize: Global Runner-Up", "The Iris Project (UK)", "For 'Zero Plastic Movement: City to River', from 1,301 applications in 108 countries."),
+    ("2025", "Equality Award 2024", "Plan International Bangladesh", "Presented at the Youth Conclave 2025 for work on girls' rights and menstrual health."),
+    ("2025", "Oitijjhya Book Influencer Award 2024: 3rd prize", "Oitijjhya Prokashoni", "For the Mobile Library, among book-based initiatives across the country."),
+    ("2025", "National Youth Partner, GOLD programme", "ActionAid Bangladesh", "Selected partner for youth-led climate and plastic-free action."),
+    ("2024", "Registered youth organisation", "Department of Youth Development", "Registration No. Moy-147/Gafar-006."),
+    ("2022", "Certificates for COVID-era service", "Mymensingh District Administration", "Handed to Odommo volunteers for their social work during COVID-19."),
+    ("2021", "HERO AWARD 2021: Top 150", "Arvee Foundation", "Among the top 150 of more than 2,000 applicants; crests handed over by the State Minister for Social Welfare."),
+    ("2021", "ISAB Youth Award 2021: nominee", "ISAB", "One of 10 nominees in Category B."),
+]
+
+# Photos for the home hero (crossfade). Files from the event photo pool.
+HERO = ["pw-29-lcoy-2026.jpg", "od-menstrual-health.jpg", "od-mobile-library.jpg", "pw-12-human-chain.jpg", "od-winter-clothes.jpg"]

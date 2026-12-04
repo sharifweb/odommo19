@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero %}
+{% block main %}
+{{ page_hero('Our programmes', 'Long-running programmes that grew out of single events. Each page tells the whole story, with the numbers and every related event.', [(None,'Programmes')], R, img='od-mobile-library.jpg') }}
+<section class="section"><div class="wrap">
+  {% for p in programmes %}
+  <a class="feature reveal" href="{{ R }}programmes/{{ p.slug }}.html" style="color:#dfe6ff">
+    <div class="img"{% if loop.index is even %} style="order:2"{% endif %}><img src="{{ R }}assets/img/ph/{{ p.cover }}" alt="{{ p.title }}" loading="lazy"></div>
+    <div class="body"><span class="eyebrow">{{ sectors[p.s].name }} &middot; {{ p.years }}</span><h3>{{ p.title }}</h3>{% if p.bn %}<p class="bn" style="margin-top:-6px;color:#c9d6ff">{{ p.bn }}</p>{% endif %}
+      <p>{{ p.summary }}</p>
+      <div class="nums">{% for n, l in p.nums[:3] %}<div><b>{{ n }}</b><span>{{ l }}</span></div>{% endfor %}</div>
+      <span class="btn btn-green">{{ p.events|length }} events &middot; Read more</span></div>
+  </a>
+  {% endfor %}
+</div></section>
+{% endblock %}
