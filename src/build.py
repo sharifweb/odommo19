@@ -227,8 +227,9 @@ def main():
     with_logo = sorted([p for p in used.values() if p["logo"]], key=lambda p: (-len(p["events"]), p["name"]))
     no_logo = sorted([p for p in used.values() if not p["logo"] and p["group"] in ("intl", "national", "gov")], key=lambda p: (-len(p["events"]), p["name"]))
     half = (len(with_logo) + 1) // 2
-    strip1 = with_logo[:half] + no_logo[:8]
-    strip2 = with_logo[half:] + no_logo[8:18]
+    # only real logos in the scrolling strips (lettered badges looked unfinished)
+    strip1 = with_logo[:half]
+    strip2 = with_logo[half:]
 
     env = Environment(loader=FileSystemLoader(os.path.join(HERE, "templates")), autoescape=select_autoescape(["html"]),
                       trim_blocks=True, lstrip_blocks=True)
