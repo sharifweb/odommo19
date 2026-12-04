@@ -50,7 +50,7 @@ OVR = {
                   "marched and held a rally; speakers included director Tayab Mridha and Udayan Torun Sangha president Mofizul Haque Shakil."},
     113: {"desc": "An Odommo delegation visited both academies to present the mobile library and met Shishu Academy Director General "
                    "Anjir Liton, writer and Bangla Academy editor Moni Haider, and writer Pias Majid, arranged by Masum Munawar."},
-    0: {"desc": "On 4 October 2018, three classmates preparing for the SSC examination of 2019 sat in a circle on the field of "
+    0: {"desc": "On 4 October 2018, three classmates preparing for the SSC examination of 2019, Muhtasim Fuad, MD Tayab Mridha and Md. Shariful Islam, sat in a circle on the field of "
                  "Gafargaon Islamia Govt. High School, chose the name Odommo '19 and formed a non-political, voluntary youth "
                  "organisation. Odommo (অদম্য) means indomitable; '19 is their SSC batch. They started with pocket money and the motto "
                  "\"Our Pleasure To Help You\". Membership forms were printed and handed out after school, and the first public post "
@@ -88,7 +88,7 @@ EXCLUDE_PHOTOS = {"2022-01-07_post-tN9hFKBzTSwl_img-1.jpg", "2022-12-19_post-7As
                   "2022-02-22_post-813751952630_img-1.jpg", "2023-03-20_post-569967973554_img-2.jpg"}
 
 # words never allowed on the public site
-BANNED = re.compile(r"bangabandhu|mujib|100,000|one hundred thousand|lakh|BDT|Fuad", re.I)
+BANNED = re.compile(r"bangabandhu|mujib|100,000|one hundred thousand|lakh|BDT", re.I)
 
 
 def slugify(s):
