@@ -235,3 +235,9 @@ TOP_PARTNERS = ["UNDP Bangladesh", "UNICEF Bangladesh", "UNFPA Bangladesh", "UNE
                 "Plan International Bangladesh", "The Asia Foundation", "VSO Bangladesh", "Asia-Europe Foundation (ASEF)",
                 "Room to Read Bangladesh", "Practical Action Bangladesh", "GAIN Bangladesh", "BRAC C3ER", "The Iris Project",
                 "Embassy of Switzerland in Bangladesh", "Rotary Club of Dhaka Kawran Bazar", "Fridays For Future Bangladesh"]
+
+# Lead photo overrides: a real event photo first on cards and event pages (slug -> [(file, caption)])
+EVENT_PHOTOS = {
+    "2026-iris-prize-2026-stem-prize-global-runner-up": [("pw-08-tea-stall.jpg", "Single-use plastic free model tea stall, Zero Plastic Movement: City to River, Mymensingh")],
+    "2019-best-volunteer-awards-2018-19": [("2019-10-05_post-065840694094_img-1.jpg", "Members with a crest at the first anniversary, October 2019")],
+}

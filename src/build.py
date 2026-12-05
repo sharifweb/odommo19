@@ -84,6 +84,17 @@ def process_photo(name):
     sm.save(th, "JPEG", quality=78, optimize=True, progressive=True)
 
 
+NOT_PHOTO = re.compile(r"\b(poster|card|banner of|event banner|banner \"|slide|screenshot|graphic|certificate and crest|registration certificate|"
+                       r"nominee list|contents page|application form|projector screen|close-up of a pack|teaser|backdrop showing|"
+                       r"board, listing|\"our youth partners\" board|new logo|medals|ludo)", re.I)
+GALLERY_SKIP = {"2024-12-21_post-493460014534_img-1.jpg", "2023-03-10_post-637381900146_img-2.jpg", "2023-03-31_post-884094008808_img-1.jpg", "pw-14-dustbin.jpg", "pw-16-graffiti.jpg", "2022-02-09_post-593683274637_img-2.jpg", "2022-mahiyoshi-bandarban-banner.jpg", "2021-12-13_post-990313601641_img-1.jpg", "2023-12-05_post-989608798255_img-1.jpg"}
+
+
+def is_people_photo(p):
+    """Gallery shows only real event photos with people: no posters, cards, banners, slides or documents."""
+    return p["file"] not in GALLERY_SKIP and not NOT_PHOTO.search(p.get("alt") or "")
+
+
 def process_logo(name):
     for d in LOGO_DIRS:
         p = os.path.join(d, name)
@@ -130,6 +141,10 @@ def main():
     events, reg = load()
     by_i = {e["i"]: e for e in events}
     by_slug = {e["slug"]: e for e in events}
+    for sl, items in getattr(C, "EVENT_PHOTOS", {}).items():
+        if sl in by_slug:
+            e = by_slug[sl]
+            e["photos"] = [{"file": f, "alt": c} for f, c in items] + [p for p in e["photos"] if p["file"] not in {f for f, _ in items}]
 
     # partners
     for p in reg.values():
@@ -326,7 +341,7 @@ def main():
     gal, seen = [], set()
     for e in reversed(events):
         for p in e["photos"]:
-            if p["file"] in seen:
+            if p["file"] in seen or not is_people_photo(p):
                 continue
             seen.add(p["file"])
             gal.append({"file": p["file"], "alt": p["alt"], "title": e["title"], "date": e["date"], "slug": e["slug"], "y": e["year"], "s": e["sector"]})
