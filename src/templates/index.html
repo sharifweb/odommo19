@@ -49,7 +49,7 @@
     <a class="card reveal" href="{{ R }}programmes/{{ p.slug }}.html">
       <div class="img"><img src="{{ R }}assets/img/th/{{ p.cover }}" alt="{{ p.title }}" loading="lazy"><span class="tag"><i style="background:{{ sectors[p.s].color }}"></i>{{ sectors[p.s].name }}</span></div>
       <div class="body"><h3>{{ p.title }}</h3>{% if p.bn %}<div class="bn small">{{ p.bn }}</div>{% endif %}<p>{{ p.short }}</p>
-      <div class="mini-nums">{% for n, l in p.nums[:2] %}<span><b>{{ n }}</b> {{ l }}</span>{% endfor %}</div><span class="more">{{ p.events|length }} events &middot; Read more</span></div>
+      <div class="mini-nums">{% for n, l in p.nums[:2] %}<span><b>{{ n }}</b> {{ l }}</span>{% endfor %}</div><span class="more">Read more</span></div>
     </a>
   {% endfor %}
   </div>

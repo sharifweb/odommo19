@@ -1,7 +1,7 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero, event_row, logo_tile %}
 {% block main %}
 {{ page_hero(p.title, None, [('programmes.html','Programmes'),(None, p.title)], R, img=p.cover, bn=p.bn,
-   tags='<span class="tag">' ~ sectors[p.s].name ~ '</span><span class="tag">' ~ p.years ~ '</span><span class="tag">' ~ p.events|length ~ ' events</span>') }}
+   tags='<span class="tag">' ~ sectors[p.s].name ~ '</span><span class="tag">' ~ p.years ~ '</span>') }}
 <section class="section"><div class="wrap split" style="align-items:start">
   <div><span class="eyebrow">The story</span><p class="lead" style="color:var(--ink)">{{ p.summary }}</p>
     <div class="numtiles">{% for n, l in p.nums %}<div><b>{{ n }}</b><span>{{ l }}</span></div>{% endfor %}</div></div>
