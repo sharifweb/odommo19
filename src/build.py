@@ -54,7 +54,7 @@ HERO_CAPS = {
     "od-winter-clothes.jpg": "Ushnotar Chhoya, winter clothes for people in need",
 }
 MOSAIC = ["od-y2018-street-school.jpg", "pw-10-street-drama.jpg", "od-y2023-book-exchange.jpg"]
-ABOUT_MOSAIC = ["od-blanket-2018.jpg", "od-y2019-cycle-rally.jpg", "2019-12-28_post-674146966596_img-1.jpg"]
+ABOUT_MOSAIC = ["pw-29-lcoy-2026.jpg", "2019-09-29_post-830277784317_img-2.jpg", "pw-23-training-dec2025.jpg"]
 PALETTE = ["#001455", "#2176FA", "#3D7A1E", "#14A3A3", "#7A5CC8", "#D9487D", "#E8962E", "#0a6e8a"]
 
 

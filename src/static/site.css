@@ -359,3 +359,21 @@ footer.site .social svg{width:18px;height:18px;fill:#fff}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:200;background:#fff;padding:8px 14px;border-radius:8px}
 @media (max-width:760px){.topbar .wrap>span:first-child{display:none}.topbar .wrap{justify-content:center}}
 @media (max-width:960px){.side{position:static}}
+
+/* About: four equal best photos */
+.mosaic.four img,.mosaic.four img:first-child{grid-row:auto;height:230px}
+.mosaic.four img:first-child{grid-column:span 2;height:300px}
+
+@media (min-width:900px){.mosaic.four{align-self:center}}
+/* Core values: coloured cards */
+.values div{position:relative;overflow:hidden;border:none;padding:22px 20px 20px;transition:transform .25s,box-shadow .25s}
+.values div:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.values div::before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--c)}
+.values div b{color:var(--c)}
+.values div:nth-child(6n+1){--c:#2176FA;background:#EAF2FF}
+.values div:nth-child(6n+2){--c:#3D7A1E;background:#ECF6E6}
+.values div:nth-child(6n+3){--c:#0E8C8C;background:#E5F6F6}
+.values div:nth-child(6n+4){--c:#7A5CC8;background:#F1ECFB}
+.values div:nth-child(6n+5){--c:#D9487D;background:#FCEAF1}
+.values div:nth-child(6n){--c:#D9821E;background:#FDF2E3}
+.values div p{color:#3c4660}
