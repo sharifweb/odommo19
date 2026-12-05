@@ -243,6 +243,7 @@ EVENT_PHOTOS = {
 }
 EVENT_PHOTOS.update({
     "2025-imran-ahmmed-wins-vso-best-volunteer-award-2024-divisional-f": [("fb-1065514375612442.jpg", "Imran Ahmmed receives the VSO Best Volunteer Award 2024")],
+    "2021-hero-award-2021-top-150-of-2-000": [("2021-12-13_post-990313601641_img-3.jpg", "Odommo '19 members with the Hero Award 2021 certificate, Aarvi Foundation, 13 December 2021")],
     "2023-members-recognised-undp-summit-vso-award-top-20-national-pre": [("2023-12-05_post-989608798255_img-2.jpg", "Odommo '19 members with their VSO National Volunteer Award 2023 certificates, International Volunteer Day 2023")],
 })
 
