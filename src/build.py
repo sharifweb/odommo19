@@ -89,8 +89,8 @@ def process_logo(name):
         p = os.path.join(d, name)
         if os.path.exists(p):
             im = Image.open(p).convert("RGBA")
-            im.thumbnail((240, 240), Image.LANCZOS)
-            im.save(os.path.join(ROOT, "assets", "logos", name), optimize=True)
+            im.thumbnail((160, 160), Image.LANCZOS)
+            im.save(os.path.join(ROOT, "assets", "logos", os.path.splitext(name)[0] + ".webp"), "WEBP", quality=86, method=6)
             return True
     return False
 
@@ -220,8 +220,8 @@ def main():
     # logos
     os.makedirs(os.path.join(ROOT, "assets", "logos"), exist_ok=True)
     for p in reg.values():
-        if p["logo"] and not process_logo(p["logo"]):
-            p["logo"] = None
+        if p["logo"]:
+            p["logo"] = os.path.splitext(p["logo"])[0] + ".webp" if process_logo(p["logo"]) else None
 
     # static
     for sub, f in (("css", "site.css"), ("js", "site.js")):

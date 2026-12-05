@@ -1,6 +1,11 @@
 // Odommo '19 website: small, dependency-free behaviour.
 (function () {
   // mobile nav
+  var tt = document.querySelector('.theme-toggle');
+  if (tt) tt.addEventListener('click', function () {
+    var d = document.documentElement, t = d.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    d.setAttribute('data-theme', t); try { localStorage.setItem('od-theme', t); } catch (e) {}
+  });
   var burger = document.querySelector('.burger'), nav = document.querySelector('nav.main');
   if (burger) burger.addEventListener('click', function () {
     var open = nav.classList.toggle('open'); burger.setAttribute('aria-expanded', open);

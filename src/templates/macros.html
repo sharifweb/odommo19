@@ -1,5 +1,5 @@
 {% macro logo(p, R, cls='') -%}
-{%- if p.logo -%}<img src="{{ R }}assets/logos/{{ p.logo }}" alt="{{ p.name }} logo" loading="lazy">
+{%- if p.logo -%}<img src="{{ R }}assets/logos/{{ p.logo }}" alt="{{ p.name }} logo" width="80" height="80" decoding="async"{% if lazy is not defined or lazy %} loading="lazy"{% endif %}>
 {%- else -%}<span class="wordmark {{ cls }}" style="background:{{ p.color }}" aria-hidden="true">{{ p.initials }}</span>{%- endif -%}
 {%- endmacro %}
 

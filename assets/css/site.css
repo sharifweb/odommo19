@@ -454,3 +454,31 @@ footer.site .social svg{width:18px;height:18px;fill:#fff}
 .leaders3 .person{grid-template-columns:1fr;text-align:center;align-items:start;align-content:start;transition:transform .3s,box-shadow .3s}
 .leaders3 .person:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,20,85,.14)}
 .leaders3 .person .ph{margin:0 auto 4px;width:140px;height:140px;border:4px solid #fff;box-shadow:0 0 0 3px var(--blue)}
+
+/* ---------- theme toggle + dark theme ---------- */
+.theme-toggle{order:3;margin-left:6px;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--navy);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .2s,transform .3s,color .2s;flex:0 0 auto}
+.theme-toggle:hover{background:var(--blue-soft);transform:rotate(20deg)}
+.theme-toggle .i-sun{display:none}
+header.site .wrap{flex-wrap:nowrap}
+header.site nav.main{margin-left:auto}
+.brand .logo-dark{display:none}
+html[data-theme=dark]{--bg:#0a1024;--bg-2:#0f1730;--ink:#dbe3fb;--muted:#9ba7c9;--line:#243155;--blue-soft:#18244a;--card:#131c38;--shadow:0 10px 30px rgba(0,0,0,.35);color-scheme:dark}
+html[data-theme=dark] .theme-toggle{color:#ffd166}
+html[data-theme=dark] .theme-toggle .i-sun{display:block}html[data-theme=dark] .theme-toggle .i-moon{display:none}
+html[data-theme=dark] .brand .logo-light{display:none}html[data-theme=dark] .brand .logo-dark{display:block}
+html[data-theme=dark] header.site{background:rgba(10,16,36,.94)}
+html[data-theme=dark] :is(h1,h2,h3,h4,.stat b,.mv b,.mini-nums b,.bars .b b,.numtiles b,.story .it b,.values b,.contact-cards .box b,.gbody h3,.pg-body h3,.award-pill b,.tp span){color:#f2f5ff}
+html[data-theme=dark] :is(.card,.logo-tile,.years a,.box,.pager a,.chip,.ev-row,.pcard,.person,.values div,.award,.tp,.pg,.stats .grid){background:var(--card);color:var(--ink)}
+html[data-theme=dark] .gcard{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,transparent,transparent) border-box}
+html[data-theme=dark] .gcard:hover{background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--blue),var(--green)) border-box}
+html[data-theme=dark] .ticker-band{background:var(--bg-2)}
+html[data-theme=dark] :is(.pcard .lg,.org .lg,.tp img,.ev-row .partners-mini img,.logo-tile img){background:#fff;border-radius:12px}
+html[data-theme=dark] .tp img{padding:6px}
+html[data-theme=dark] .tlogo img{filter:grayscale(1) brightness(1.6);opacity:.8}
+html[data-theme=dark] .tlogo:hover img{filter:none;opacity:1}
+html[data-theme=dark] :is(.tag,.years a:hover,.years a.on,.chip.on,.chip:hover){color:#e6ecff}
+html[data-theme=dark] .btn-line{border-color:#c9d3f5;color:#e6ecff}
+html[data-theme=dark] .burger span{background:#e6ecff}
+html[data-theme=dark] .card .img .tag{background:rgba(10,16,36,.85)}
+@media (max-width:980px){html[data-theme=dark] nav.main{background:var(--card)}}
+html[data-theme=dark] .tlogo img{filter:none;opacity:.92;background:#fff;border-radius:10px;padding:4px}
