@@ -258,6 +258,8 @@ PRESS = [
      "About 1,500 books exchanged at the Book Exchange Festival in Mymensingh.", "https://www.facebook.com/odommo.19/posts/pfbid0J3FG5cbFAEx8SStYuG1MMHPBZCfsGWWqP3vG9mcotA9Bou1kh1wtdya2XCR7XYchl"),
     ("2023-09-18_post-EzzJB6WkWKol_img-1.jpg", "16 Sep 2023", "Dainik Jamalpur Songbad 24", "গফরগাঁওয়ে জলবায়ু সম্পর্কিত চিত্রাঙ্কন এবং পোস্টার ডিজাইন প্রতিযোগিতা", "Climate drawing and poster design competition in Gafargaon",
      "About a hundred students joined Odommo '19 for Climate Movement's art and poster competition.", "https://www.facebook.com/odommo.19/posts/pfbid031t7VJ5QqxTAvxUJGwqrzd8A6n5Hba8ovhewKZfSC98TCNi6wjuVLuEzzJB6WkWKol"),
+    ("2023-01-27_post-353548061863_img-1.jpg", "Jan 2023", "Dainik Shokaler Somoy", "অদম্য ১৯ এ-র আয়োজনে শীত উৎসব", "A winter festival organised by Odommo 19",
+     "Book exchange, pitha festival, a local entrepreneurs' fair, a debate and a talk on climate action; about 500 books were exchanged.", "https://www.facebook.com/odommo.19/posts/pfbid02tQL5MqxvdhwQVsavjt6tgiwkHJzYhjyebxzistPSLthVrxva8xoTKgL592WCmH2El"),
     ("2023-01-29_post-6hT1mdJz85Fl_img-1.jpg", "Jan 2023", "Newspaper report", "গফরগাঁওয়ে বই বিনিময় ও শীত উৎসব উদযাপন", "Book exchange and winter festival celebrated in Gafargaon",
      "A day-long book exchange and winter festival with a women entrepreneurs' fair; more than 200 readers swapped books for free.", "https://www.facebook.com/odommo.19/posts/pfbid0EPNwSSQU8EoegDx5HnnmqBnvDT4Bgthmq4VZDcUCbMk7GujL1kBdY6hT1mdJz85Fl"),
     ("2023-08-07_post-432053916472_img-2.jpg", "Aug 2023", "Newspaper feature", "প্রত্যন্ত অঞ্চলের সুবিধাবঞ্চিতদের পাশে...", "Beside the underprivileged in remote areas",
