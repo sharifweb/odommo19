@@ -33,13 +33,13 @@ STATS = [
     ("2018", "founded on a school field in Gafargaon", "Founding post, 10 Oct 2018"),
     ("300+", "volunteers", "Annual Report 2024-25; portfolio Oct 2026"),
     ("7", "districts with volunteer teams", "Annual Report 2024-25"),
-    ("160+", "events and projects documented", "This website's catalogue, each linked to its post"),
+    ("10", "long-running programmes", "Programmes on this site"),
     ("30+", "partner organisations", "Annual Report 2024-25"),
     ("5,000+", "books exchanged (2024-25)", "Annual Report 2024-25"),
 ]
 IMPACT = [
     ("300+", "volunteers across 7 districts", "Annual Report 2024-25; portfolio Oct 2026"),
-    ("15", "districts with documented activity", "Event catalogue on this site"),
+    ("15+", "districts reached", "Event records on this site"),
     ("~2,500", "people reached by climate sessions and campaigns", "Portfolio Oct 2026"),
     ("5,000+", "books exchanged through Book Exchange Festivals (2024-25)", "Annual Report 2024-25"),
     ("350+", "girls reached with menstrual-health kits (2024-25)", "Annual Report 2024-25"),
@@ -63,6 +63,34 @@ STORY = [
     ("The global stage", "2026", "Plastic-Free Mymensingh: model shops, the Planet vs Plastic exhibition and a city memorandum; LCOY co-lead, the Iris Prize and a COP31 side event."),
 ]
 
+# "How we grew": the landmark moments, each opening its event page (headline in our words, detail from the event record)
+GROWTH = [
+    ("2018", "Born on a school field", "2018-founding-of-odommo-19", "2018-11-08_post-567046710642_img-1.jpg",
+     "Three classmates sat in a circle on their school field, chose the name Odommo '19 and started with pocket money and a promise to help."),
+    ("2018", "400+ people tested on Victory Day", "2018-free-blood-grouping-campaign-season-1-victory-day", "2019-11-26-blood-grouping-s3.jpg",
+     "Ten weeks old, the team ran a free blood-grouping camp that tested more than 400 people."),
+    ("2019", "Iftar for madrasa students", "2019-iftar-for-madrasa-students", "2019-05-19_post-421226125223_img-2.jpg",
+     "The first Ramadan iftar for poor and orphaned madrasa students, the start of what became Ramzaner Khushi."),
+    ("2022", "Books at the reader's doorstep", "2022-mobile-library-books-at-the-readers-doorstep-launched", None,
+     "A book van built and painted by our volunteers began weekly rounds of schools and markets."),
+    ("2023", "Book Exchange Festival goes to the city", "2023-book-exchange-festival-mymensingh", None,
+     "The book swap left Gafargaon for Mymensingh city, and went on to travel to eight cities."),
+    ("2024", "200 trees for Mymensingh city", "2024-tree-plantation-in-mymensingh-city", "2024-08-16_post-884376042110_img-2.jpg",
+     "With Team VAC, our volunteers planted 200 saplings of different species in Mymensingh city."),
+    ("2024", "Climate Clash debate", "2024-climate-clash-1-0-climate-debate-competition", "2024-07-07_post-085455288669_img-2.jpg",
+     "Climate Clash 1.0 brought school students into a debate competition on climate change."),
+    ("2025", "Equality Award from Plan International", "2025-equality-award-2024-from-plan-international-bangladesh", None,
+     "Plan International Bangladesh recognised our work for girls' rights and menstrual health with its Equality Award 2024."),
+    ("2025", "A plastic-free bazar with ActionAid", "2025-single-use-plastic-free-sankipara-bazar-actionaid-gold", None,
+     "With ActionAid's GOLD programme, traders of Sankipara Bazar joined a campaign to go single-use plastic free."),
+    ("2026", "Planet vs Plastic", "2026-planet-vs-plastic-exhibition", None,
+     "A two-day exhibition of 100+ creative works against plastic pollution, visited by thousands of people."),
+    ("2026", "Iris Prize Global Runner-Up", "2026-iris-prize-2026-stem-prize-global-runner-up", "pw-08-tea-stall.jpg",
+     "Zero Plastic Movement: City to River was chosen from 1,301 applications in 108 countries."),
+    ("2026", "Our own side event at COP31", "2026-cop31-antalya-odommos-own-side-event-in-the-blue-zone", None,
+     "Odommo '19 and Rupantor hosted a side event on the unseen victims of climate migration in Antalya."),
+]
+
 MILESTONES = [
     ("4 Oct 2018", "Founded on the Gafargaon Islamia Govt. High School field."),
     ("16 Dec 2018", "First Free Blood Grouping Campaign: 400+ people tested."),
@@ -82,10 +110,13 @@ LEADERS = [
      "bio": "Co-founded Odommo '19 on the school field in 2018 and has led it as Chairman. Lecturer in Information Technology and "
             "Management at Daffodil International University, Head of Delegation for Bangladesh at the COP30 Simulation, and "
             "an exchange alumnus of UMBC (USA) and Mälardalen University (Sweden)."},
-    {"name": "MD Tayab Mridha", "role": "Co-founder and Executive Director", "photo": None, "url": None,
+    {"name": "MD Tayab Mridha", "role": "Co-founder and Executive Director", "photo": "assets/img/people/tayab-mridha.jpg", "url": None,
      "bio": "Co-founded Odommo '19 and leads its programmes as Executive Director. COP31 delegate (Antalya, 2026), Co-Lead for "
             "Strategy and Resource Mobilization at LCOY Bangladesh 2026, and among the top 20 of 1,500 for VSO Bangladesh's "
             "National Volunteer Award 2023."},
+    {"name": "Muhtasim Fuad", "role": "Co-founder", "photo": "assets/img/people/muhtasim-fuad.jpg", "url": None,
+     "bio": "One of the three classmates who founded Odommo '19 on the school field on 4 October 2018, and Chairman of its third "
+            "Executive Committee (2020 to 2021)."},
 ]
 
 WINGS = [
@@ -170,13 +201,13 @@ PROGRAMMES = [
      "nums": [("5", "seasons"), ("~400", "garments in 2021"), ("~300", "people in Kurigram (2022)")],
      "ids": [3, 30, 43, 44, 67, 68, 90]},
     {"slug": "ramadan-and-eid", "title": "Ramzaner Khushi and Eid for children", "bn": "রমজানের খুশি", "s": "HUM",
-     "cover": "2021-slide4-iftar-swabolombi.jpg",
+     "cover": "2022-04-23_post-180891649249_img-1.jpg",
      "summary": "Iftar for madrasa and orphanage students in every Ramadan from 2019 to 2023, and Eid clothes, gifts and festivals for children "
                 "who would otherwise go without.",
      "nums": [("4", "Ramadan seasons"), ("120", "students fed (2021)")],
      "ids": [13, 15, 35, 53, 58, 75, 101, 103]},
     {"slug": "blood-grouping", "title": "Free Blood Grouping", "bn": "ফ্রি ব্লাড গ্রুপিং", "s": "HEA",
-     "cover": "2018-12-blood-grouping-banner.jpg",
+     "cover": "2019-11-26-blood-grouping-s3.jpg",
      "summary": "Odommo's first big public programme: free blood-group testing on Victory Day 2018, repeated in 2019, so that people "
                 "know their group when a donor is needed.",
      "nums": [("400+", "people tested on 16 Dec 2018"), ("3", "seasons")],
@@ -198,3 +229,9 @@ AWARDS = [
 
 # Photos for the home hero (crossfade). Files from the event photo pool.
 HERO = ["pw-29-lcoy-2026.jpg", "od-menstrual-health.jpg", "od-mobile-library.jpg", "pw-12-human-chain.jpg", "od-winter-clothes.jpg"]
+
+# Best-known partners for the home page "top partners and collaborators" grid (shown only if a real logo exists)
+TOP_PARTNERS = ["UNDP Bangladesh", "UNICEF Bangladesh", "UNFPA Bangladesh", "UNESCO Dhaka", "Save the Children", "ActionAid Bangladesh",
+                "Plan International Bangladesh", "The Asia Foundation", "VSO Bangladesh", "Asia-Europe Foundation (ASEF)",
+                "Room to Read Bangladesh", "Practical Action Bangladesh", "GAIN Bangladesh", "BRAC C3ER", "The Iris Project",
+                "Embassy of Switzerland in Bangladesh", "Rotary Club of Dhaka Kawran Bazar", "Fridays For Future Bangladesh"]

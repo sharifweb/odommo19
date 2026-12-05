@@ -1,10 +1,6 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero %}
 {% block main %}
 {{ page_hero('Year by year', 'Our record from the first membership forms in October 2018 to COP31 in November 2026. Every entry links to the original post on our Facebook page.', [(None,'Year by year')], R, img='pw-04-crowd.jpg') }}
-<section class="section"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">Activity</span><h2>Documented entries per year</h2></div><a class="link-arrow" href="{{ R }}events.html">Search all events</a></div>
-  <div class="bars">{% for y in years %}<a class="b" href="{{ R }}years/{{ y.year }}.html"><b>{{ y.count }}</b><i style="height:{{ (y.count / ymax * 160)|round }}px"></i><span>{{ y.year }}</span></a>{% endfor %}</div>
-</div></section>
 <section class="section alt"><div class="wrap">
   {% for y in years|reverse %}
   <a class="feature reveal" href="{{ R }}years/{{ y.year }}.html" style="background:{% if loop.index is even %}#0a2170{% else %}var(--navy){% endif %};color:#dfe6ff">

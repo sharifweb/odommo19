@@ -9,8 +9,4 @@
   {% endfor %}
   </div>
 </div></section>
-<section class="section alt"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">In numbers</span><h2>Documented activity by area</h2></div></div>
-  <div class="hbars">{% for code, s in sectors.items() %}<div class="r"><span>{{ s.name }}</span><div><i style="width:{{ (s.count / smax * 100)|round }}%;background:{{ s.color }}"></i></div><b>{{ s.count }}</b></div>{% endfor %}</div>
-</div></section>
 {% endblock %}

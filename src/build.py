@@ -54,6 +54,11 @@ HERO_CAPS = {
     "od-winter-clothes.jpg": "Ushnotar Chhoya, winter clothes for people in need",
 }
 MOSAIC = ["od-y2018-street-school.jpg", "pw-10-street-drama.jpg", "od-y2023-book-exchange.jpg"]
+YEAR_COVERS = {2018: "2018-12-09_post-646121669401_img-1.jpg", 2019: "2019-04-14_post-561208111225_img-2.jpg",
+               2020: "2020-10-08_post-338872266788_img-1.jpg", 2021: "2021-01-ushnotar-chhoya-s3.jpg",
+               2022: "2022-climate-movement.jpg", 2023: "2023-11-25_post-016069395609_img-1.jpg",
+               2024: "2024-01-27_post-824095514806_img-1.jpg", 2025: "pw-06-climate-strike-2025.jpg",
+               2026: "pw-35-innovation-winners.jpg"}
 ABOUT_MOSAIC = ["pw-29-lcoy-2026.jpg", "2019-09-29_post-830277784317_img-2.jpg", "pw-23-training-dec2025.jpg"]
 PALETTE = ["#001455", "#2176FA", "#3D7A1E", "#14A3A3", "#7A5CC8", "#D9487D", "#E8962E", "#0a6e8a"]
 
@@ -189,7 +194,7 @@ def main():
         top = sorted(top, key=lambda e: evs.index(e))
         mix = Counter(e["sector"] for e in evs).most_common()
         theme, lead = YEAR_TEXT[y]
-        cover = (top[0]["photos"][0]["file"] if top else evs[0]["photos"][0]["file"] if evs[0]["photos"] else "od-y2018-street-school.jpg")
+        cover = YEAR_COVERS.get(y) or (top[0]["photos"][0]["file"] if top else evs[0]["photos"][0]["file"] if evs[0]["photos"] else "od-y2018-street-school.jpg")
         years.append({"year": y, "count": len(evs), "events": evs, "top": top, "mix": mix, "mixmax": mix[0][1], "theme": theme, "lead": lead,
                       "cover": cover, "prev": y - 1 if y - 1 in allyears else None, "next": y + 1 if y + 1 in allyears else None})
     ymax = max(y["count"] for y in years)
@@ -228,6 +233,7 @@ def main():
     no_logo = sorted([p for p in used.values() if not p["logo"] and p["group"] in ("intl", "national", "gov")], key=lambda p: (-len(p["events"]), p["name"]))
     half = (len(with_logo) + 1) // 2
     # only real logos in the scrolling strips (lettered badges looked unfinished)
+    top_partners = [p for n in C.TOP_PARTNERS for p in used.values() if p['name'] == n and p['logo']]
     strip1 = with_logo[:half]
     strip2 = with_logo[half:]
 
@@ -257,14 +263,15 @@ def main():
     latest = sorted(latest, key=lambda e: events.index(e), reverse=True)
     write("index.html", "index.html", title=site["name"], active="index.html", hero=[ph(h) for h in C.HERO], stats=C.STATS,
           mission=C.MISSION, vision=C.VISION, mosaic=[ph(m, "Odommo '19 in action") for m in MOSAIC],
-          top=[prog_by_slug[s] for s in C.TOP_PROGRAMMES], strip1=strip1, strip2=strip2, partner_count=len(used),
+          top=[prog_by_slug[s] for s in C.TOP_PROGRAMMES], strip1=strip1, strip2=strip2, ticker=with_logo, top_partners=top_partners, awards=C.AWARDS[:6], partner_count=len(used),
           years=years, latest=latest, total=len(events), desc=site["tagline"])
     # about
     reg_slug = by_i[121]["slug"]
     leaders = [dict(l, initials=initials(l["name"])) for l in C.LEADERS]
+    growth = [dict(year=y, head=h, e=by_slug[sl], photo=(pho or (by_slug[sl]["photos"][0]["file"] if by_slug[sl]["photos"] else None)), text=t) for y, h, sl, pho, t in C.GROWTH]
     write("about.html", "about.html", title="About Odommo '19", active="about.html", mosaic=[ph(m, "Odommo '19, early years") for m in ABOUT_MOSAIC],
           mission=C.MISSION, vision=C.VISION, values=C.VALUES, approach=C.APPROACH, focus=C.FOCUS, story=C.STORY,
-          milestones=C.MILESTONES, leaders=leaders, wings=C.WINGS, reg_slug=reg_slug,
+          milestones=C.MILESTONES, growth=growth, leaders=leaders, wings=C.WINGS, reg_slug=reg_slug,
           desc="The story, mission, vision, values and leadership of Odommo '19 Youth Foundation.")
     # programmes
     write("programmes.html", "programmes.html", title="Programmes", active="programmes.html", programmes=progs,

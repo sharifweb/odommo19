@@ -16,6 +16,10 @@
   {% for n, l, s in stats %}<div class="stat"><b data-n="{{ n }}">{{ n }}</b><span>{{ l }}</span></div>{% endfor %}
 </div></div></section>
 
+<section class="ticker-band"><div class="wrap tb-head"><span>Our partners and collaborators</span></div>
+  <div class="marquee ticker"><div class="track">{% for p in ticker + ticker %}<a class="tlogo" href="{{ R }}partners/{{ p.slug }}.html" title="{{ p.name }}"><img src="{{ R }}assets/logos/{{ p.logo }}" alt="{{ p.name }} logo" loading="lazy"></a>{% endfor %}</div></div>
+</section>
+
 <section class="section"><div class="wrap split">
   <div class="reveal">
     <span class="eyebrow">Who we are</span>
@@ -53,22 +57,25 @@
 </div></section>
 
 <section class="section"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">What we do</span><h2>Six areas of work</h2></div><p class="lead">Every activity we have documented since 2018 belongs to one of these areas. Open one to see all of its events.</p></div>
+  <div class="head"><div><span class="eyebrow">What we do</span><h2>Six areas of work</h2></div><p class="lead">Everything we do since 2018 falls into one of these areas. Open one to see its stories.</p></div>
   <div class="grid-3">
   {% for code in ['CLI','EDU','HEA','HUM','YLC','CIV'] %}{% set s = sectors[code] %}
     <a class="sector-card reveal" href="{{ R }}work/{{ s.slug }}.html"><img src="{{ R }}assets/img/th/{{ s.cover }}" alt="{{ s.name }}" loading="lazy">
-      <div class="body"><h3>{{ s.name }}</h3><p>{{ s.short }}</p><span class="count">{{ s.count }} documented activities</span></div></a>
+      <div class="body"><h3>{{ s.name }}</h3><p>{{ s.short }}</p><span class="count">Explore this area</span></div></a>
   {% endfor %}
   </div>
 </div></section>
 
 <section class="section alt"><div class="wrap">
-  <div class="head"><div><span class="eyebrow">Partners</span><h2>Working with national and international partners</h2></div><p class="lead">We have 30+ partner organisations, and {{ partner_count }} organisations have joined at least one of our activities: UN agencies, international NGOs, national networks, government offices, libraries, schools and publishers.</p></div>
-</div>
-  <div class="marquee"><div class="track">{% for p in strip1 + strip1 %}{{ logo_tile(p, R) }}{% endfor %}</div></div>
-  <div class="marquee reverse" style="margin-top:14px"><div class="track">{% for p in strip2 + strip2 %}{{ logo_tile(p, R) }}{% endfor %}</div></div>
-  <div class="wrap"><p class="center mt"><a class="btn btn-line" href="{{ R }}partners.html">See all partners</a></p></div>
-</section>
+  <div class="head"><div><span class="eyebrow">Partners</span><h2>Our top partners and collaborators</h2></div><p class="lead">UN agencies, international NGOs and national networks we have run programmes, trainings and campaigns with.</p></div>
+  <div class="tp-grid">{% for p in top_partners[:12] %}<a class="tp reveal" href="{{ R }}partners/{{ p.slug }}.html"><img src="{{ R }}assets/logos/{{ p.logo }}" alt="{{ p.name }} logo" loading="lazy"><span>{{ p.name }}</span></a>{% endfor %}</div>
+  <p class="center mt"><a class="btn btn-primary" href="{{ R }}partners.html">View all partners</a></p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">Recognition</span><h2>Awards and recognition</h2></div><a class="link-arrow" href="{{ R }}impact.html#awards">All awards</a></div>
+  <div class="aw-grid">{% for y, t, by, d in awards %}<div class="aw reveal"><span class="aw-y">{{ y }}</span><h3>{{ t }}</h3><b>{{ by }}</b><p>{{ d }}</p></div>{% endfor %}</div>
+</div></section>
 
 <section class="section dark"><div class="wrap">
   <div class="head"><div><span class="eyebrow">Our journey</span><h2>Eight years, year by year</h2></div><p class="lead">Pick a year to see the main events, the numbers behind them and a link to every original post.</p></div>

@@ -377,3 +377,80 @@ footer.site .social svg{width:18px;height:18px;fill:#fff}
 .values div:nth-child(6n+5){--c:#D9487D;background:#FCEAF1}
 .values div:nth-child(6n){--c:#D9821E;background:#FDF2E3}
 .values div p{color:#3c4660}
+
+/* About: How we grew, landmark cards on a timeline */
+.grow{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:28px}
+.gcard{display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(0,20,85,.08);text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s}
+.gcard:hover{transform:translateY(-6px);box-shadow:0 14px 36px rgba(0,20,85,.16)}
+.gimg{position:relative;height:190px;background:linear-gradient(135deg,#001455,#2176FA)}
+.gimg img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gcard:hover .gimg img{transform:scale(1.06)}
+.gyear{position:absolute;left:14px;bottom:-16px;background:linear-gradient(135deg,#2176FA,#3D7A1E);color:#fff;font-weight:800;font-size:1rem;padding:6px 14px;border-radius:999px;box-shadow:0 4px 12px rgba(0,0,0,.18)}
+.gbody{padding:26px 20px 20px;display:flex;flex-direction:column;flex:1}
+.gbody small{color:var(--green);font-weight:600;font-size:.8rem}
+.gbody h3{font-size:1.12rem;color:var(--navy);margin:4px 0 8px}
+.gbody p{font-size:.9rem;color:var(--muted);margin:0 0 12px;flex:1}
+@media (max-width:980px){.grow{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.grow{grid-template-columns:1fr}}
+
+/* How we grew: richer hover */
+.gcard{position:relative;border:2px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,transparent,transparent) border-box}
+.gcard:hover{background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#2176FA,#3D7A1E) border-box;transform:translateY(-8px) scale(1.015)}
+.gimg{overflow:visible}
+.gimg img{border-radius:16px 16px 0 0}
+.gimg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,20,85,0) 40%,rgba(0,20,85,.55));opacity:0;transition:opacity .3s;border-radius:16px 16px 0 0}
+.gcard:hover .gimg::after{opacity:1}
+.gyear{z-index:2;transition:transform .3s,background .3s}
+.gcard:hover .gyear{transform:translateY(-4px) scale(1.08);background:linear-gradient(135deg,#3D7A1E,#2176FA)}
+.gcard .link-arrow{transition:letter-spacing .3s,color .3s}
+.gcard:hover .link-arrow{color:var(--green);letter-spacing:.02em}
+.gcard:hover h3{color:var(--blue)}
+.gbody h3{transition:color .3s}
+
+/* Home: partner ticker band */
+.ticker-band{background:#fff;padding:26px 0 18px;border-bottom:1px solid var(--line)}
+.tb-head{text-align:center;margin-bottom:10px}
+.tb-head span{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.ticker .track{gap:48px;align-items:center;animation-duration:90s}
+.tlogo{flex:0 0 auto;height:64px;display:flex;align-items:center}
+.tlogo img{height:56px;max-width:140px;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s,transform .3s}
+.tlogo:hover img{filter:none;opacity:1;transform:scale(1.1)}
+/* Home: top partners grid */
+.tp-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:24px}
+.tp{background:#fff;border-radius:16px;padding:18px 10px 14px;display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;border:1px solid var(--line);transition:transform .25s,box-shadow .25s,border-color .25s}
+.tp:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--blue)}
+.tp img{height:70px;max-width:120px;object-fit:contain}
+.tp span{font-size:.72rem;color:var(--navy);text-align:center;font-weight:600;line-height:1.25}
+@media (max-width:980px){.tp-grid{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:600px){.tp-grid{grid-template-columns:repeat(2,1fr)}}
+/* Home: awards */
+.aw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.aw{position:relative;background:linear-gradient(135deg,#001455,#0b2a8a);color:#dfe6ff;border-radius:18px;padding:24px 22px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.aw:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(0,20,85,.3)}
+.aw::after{content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;background:rgba(61,122,30,.35)}
+.aw-y{display:inline-block;background:#3D7A1E;color:#fff;font-weight:700;font-size:.8rem;padding:3px 12px;border-radius:999px}
+.aw h3{color:#fff;font-size:1.05rem;margin:12px 0 4px}
+.aw b{color:#9fc2ff;font-size:.85rem;font-weight:600}
+.aw p{font-size:.86rem;margin:8px 0 0;color:#c9d6ff}
+@media (max-width:980px){.aw-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.aw-grid{grid-template-columns:1fr}}
+/* Programmes page: compact cards */
+.pg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pg{display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 22px rgba(0,20,85,.08);text-decoration:none;color:inherit;transition:transform .25s,box-shadow .25s}
+.pg:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(0,20,85,.16)}
+.pg-img{position:relative;height:180px;overflow:hidden}
+.pg-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.pg:hover .pg-img img{transform:scale(1.06)}
+.pg-img .tag{position:absolute;left:12px;top:12px}
+.pg-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.pg-body small{color:var(--green);font-weight:600;font-size:.78rem}
+.pg-body h3{font-size:1.1rem;color:var(--navy);margin:4px 0 6px}
+.pg-body p{font-size:.88rem;color:var(--muted);margin:0 0 10px;flex:1}
+@media (max-width:980px){.pg-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.pg-grid{grid-template-columns:1fr}}
+/* leaders: three across */
+.leaders3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:980px){.leaders3{grid-template-columns:1fr}}
+.leaders3 .person{grid-template-columns:1fr;text-align:center;align-items:start;align-content:start;transition:transform .3s,box-shadow .3s}
+.leaders3 .person:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(0,20,85,.14)}
+.leaders3 .person .ph{margin:0 auto 4px;width:140px;height:140px;border:4px solid #fff;box-shadow:0 0 0 3px var(--blue)}
