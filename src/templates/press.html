@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% from "macros.html" import page_hero %}
+{% block main %}
+{{ page_hero('In the news', 'What newspapers have written about Odommo \'19. Click a cutting to read it in full.', [(None,'In the news')], R, img='pw-04-crowd.jpg') }}
+<section class="section"><div class="wrap">
+  <div class="press-grid">{% for f, d, paper, bn, en, about, link in press %}<article class="press reveal">
+    <div class="pimg"><img src="{{ R }}assets/img/th/{{ f }}" data-full="{{ R }}assets/img/ph/{{ f }}" data-cap="{{ paper }}, {{ d }}: {{ en }}" alt="{{ paper }} cutting: {{ en }}" loading="lazy"></div>
+    <div class="pbody"><span class="pmeta"><b>{{ paper }}</b> &middot; {{ d }}</span><h3>{{ en }}</h3><p class="bn">{{ bn }}</p><p>{{ about }}</p>
+    {% if link %}<a class="link-arrow" href="{{ link }}" target="_blank" rel="noopener">See our post</a>{% endif %}</div>
+  </article>{% endfor %}</div>
+</div></section>
+{% endblock %}

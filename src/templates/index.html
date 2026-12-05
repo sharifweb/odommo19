@@ -72,6 +72,12 @@
   <p class="center mt"><a class="btn btn-primary" href="{{ R }}partners.html">View all partners</a></p>
 </div></section>
 
+<section class="section alt"><div class="wrap">
+  <div class="head"><div><span class="eyebrow">In the news</span><h2>What the papers say</h2></div><a class="link-arrow" href="{{ R }}press.html">All news coverage</a></div>
+  <div class="press-grid three">{% for f, d, paper, bn, en, about, link in press %}<a class="press reveal" href="{{ R }}press.html">
+    <div class="pimg"><img src="{{ R }}assets/img/th/{{ f }}" alt="{{ paper }} cutting: {{ en }}" loading="lazy"></div>
+    <div class="pbody"><span class="pmeta"><b>{{ paper }}</b> &middot; {{ d }}</span><h3>{{ en }}</h3><p class="bn">{{ bn }}</p></div></a>{% endfor %}</div>
+</div></section>
 <section class="section"><div class="wrap">
   <div class="head"><div><span class="eyebrow">Recognition</span><h2>Awards and recognition</h2></div><a class="link-arrow" href="{{ R }}impact.html#awards">All awards</a></div>
   <div class="aw-grid">{% for y, t, by, d in awards %}<div class="aw reveal"><span class="aw-y">{{ y }}</span><h3>{{ t }}</h3><b>{{ by }}</b><p>{{ d }}</p></div>{% endfor %}</div>

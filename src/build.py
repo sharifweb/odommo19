@@ -30,7 +30,7 @@ ICONS = {
     "mail": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7.1V17h16V7.1l-8 5.1zM5.1 7 12 11.4 18.9 7H5.1z"/></svg>',
 }
 NAV = [("about.html", "About"), ("programmes.html", "Programmes"), ("work.html", "Focus areas"), ("timeline.html", "Year by year"),
-       ("partners.html", "Partners"), ("impact.html", "Impact"), ("gallery.html", "Gallery")]
+       ("partners.html", "Partners"), ("impact.html", "Impact"), ("press.html", "News"), ("gallery.html", "Gallery")]
 
 YEAR_TEXT = {
     2018: ("The founding", "Membership forms, a first lesson for street children, blankets for the winter and free blood grouping for 400+ people on Victory Day."),
@@ -215,7 +215,7 @@ def main():
     ymax = max(y["count"] for y in years)
 
     # photos to process
-    needed = set(C.HERO) | set(MOSAIC) | set(ABOUT_MOSAIC) | set(SECTOR_COVERS.values()) | {p["cover"] for p in progs} | {y["cover"] for y in years}
+    needed = {f for f, *_ in C.PRESS} | set(C.HERO) | set(MOSAIC) | set(ABOUT_MOSAIC) | set(SECTOR_COVERS.values()) | {p["cover"] for p in progs} | {y["cover"] for y in years}
     needed |= {"pw-04-crowd.jpg", "od-mobile-library.jpg", "od-y2025-jamalpur-schools.jpg", "pw-03-gold-market.jpg", "pw-24-exhibition.jpg",
                "pw-10-street-drama.jpg", "pw-23-training-dec2025.jpg", "od-y2018-street-school.jpg"}
     for e in events:
@@ -278,7 +278,7 @@ def main():
     latest = sorted(latest, key=lambda e: events.index(e), reverse=True)
     write("index.html", "index.html", title=site["name"], active="index.html", hero=[ph(h) for h in C.HERO], stats=C.STATS,
           mission=C.MISSION, vision=C.VISION, mosaic=[ph(m, "Odommo '19 in action") for m in MOSAIC],
-          top=[prog_by_slug[s] for s in C.TOP_PROGRAMMES], strip1=strip1, strip2=strip2, ticker=with_logo, top_partners=top_partners, awards=C.AWARDS[:6], partner_count=len(used),
+          top=[prog_by_slug[s] for s in C.TOP_PROGRAMMES], strip1=strip1, strip2=strip2, ticker=with_logo, top_partners=top_partners, awards=C.AWARDS[:6], press=C.PRESS[:3], partner_count=len(used),
           years=years, latest=latest, total=len(events), desc=site["tagline"])
     # about
     reg_slug = by_i[121]["slug"]
@@ -345,6 +345,8 @@ def main():
                 continue
             seen.add(p["file"])
             gal.append({"file": p["file"], "alt": p["alt"], "title": e["title"], "date": e["date"], "slug": e["slug"], "y": e["year"], "s": e["sector"]})
+    write("press.html", "press.html", title="In the news", active="press.html", press=C.PRESS,
+          desc="Newspaper coverage of Odommo '19 Youth Foundation.")
     write("gallery.html", "gallery.html", title="Gallery", active="gallery.html", photos=gal, year_list=[y["year"] for y in reversed(years)],
           desc="Photos from Odommo '19 programmes, 2018 to 2026.")
     write("contact.html", "contact.html", title="Get involved", active="contact.html",

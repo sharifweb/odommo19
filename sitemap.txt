@@ -340,6 +340,7 @@ partners/jatiya-nagorik-committee.html
 partners/abdul-hamid-bachchu.html
 partners/imtiaz.html
 impact.html
+press.html
 gallery.html
 contact.html
 404.html

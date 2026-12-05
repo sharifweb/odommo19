@@ -482,3 +482,20 @@ html[data-theme=dark] .burger span{background:#e6ecff}
 html[data-theme=dark] .card .img .tag{background:rgba(10,16,36,.85)}
 @media (max-width:980px){html[data-theme=dark] nav.main{background:var(--card)}}
 html[data-theme=dark] .tlogo img{filter:none;opacity:.92;background:#fff;border-radius:10px;padding:4px}
+/* ---------- in the news ---------- */
+.press-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+.press-grid.three{grid-template-columns:repeat(3,1fr)}
+.press{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .25s,box-shadow .25s,border-color .25s}
+.press:hover{transform:translateY(-6px);box-shadow:var(--shadow-2);border-color:var(--blue)}
+.press .pimg{height:300px;overflow:hidden;background:#f1ede4}
+.press-grid.three .press .pimg{height:230px}
+.press .pimg img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s;cursor:zoom-in}
+.press:hover .pimg img{transform:scale(1.05)}
+.press .pbody{padding:18px 22px 22px}
+.press .pmeta{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.press .pmeta b{color:var(--green)}
+.press h3{margin:6px 0 4px;font-size:1.08rem}
+.press .bn{font-family:var(--bn);color:var(--muted);margin-bottom:8px}
+.press p{font-size:.92rem}
+@media (max-width:900px){.press-grid,.press-grid.three{grid-template-columns:1fr}}
+html[data-theme=dark] .press{background:var(--card)}

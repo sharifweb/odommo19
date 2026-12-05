@@ -241,3 +241,23 @@ EVENT_PHOTOS = {
     "2026-iris-prize-2026-stem-prize-global-runner-up": [("pw-08-tea-stall.jpg", "Single-use plastic free model tea stall, Zero Plastic Movement: City to River, Mymensingh")],
     "2019-best-volunteer-awards-2018-19": [("2019-10-05_post-065840694094_img-1.jpg", "Members with a crest at the first anniversary, October 2019")],
 }
+EVENT_PHOTOS.update({
+    "2025-imran-ahmmed-wins-vso-best-volunteer-award-2024-divisional-f": [("fb-1065514375612442.jpg", "Imran Ahmmed receives the VSO Best Volunteer Award 2024")],
+    "2023-members-recognised-undp-summit-vso-award-top-20-national-pre": [("2023-12-05_post-989608798255_img-2.jpg", "Odommo '19 members with their VSO National Volunteer Award 2023 certificates, International Volunteer Day 2023")],
+})
+
+# In the news: newspaper cuttings shared on our Facebook page (file, date, paper, headline in Bangla, headline in English, topic, post link)
+PRESS = [
+    ("2026-11-16_post-4eW1oRe2cGxl_img-1.jpg", "16 Nov 2026", "Desh Rupantor", "তৃণমূল থেকে জলবায়ু কূটনীতির সর্বোচ্চ মঞ্চে", "From the grassroots to the highest stage of climate diplomacy",
+     "A feature on Odommo '19 at COP31 in Antalya and its climate work at the grassroots.", "https://www.facebook.com/odommo.19/posts/pfbid02WGZjvihHVVUzi7NPdDeYkz7eVktgwawPiyfNAd2B6BaURQuxp7vvE4eW1oRe2cGxl"),
+    ("2025-03-16_post-SZN1iWa3VAYl_img-1.jpg", "Mar 2025", "Newspaper report", "পঞ্চগড়ে পালিত হলো বই উৎসব", "Book festival celebrated in Panchagarh",
+     "The Book Exchange Festival in Panchagarh, organised by Odommo '19 Pathagar and Rupantor.", "https://www.facebook.com/odommo.19/posts/pfbid0nRG7iDxRYfzSXToVSWj5u1TF6xV8aveTuvQjW8j89EDRz9cLxAmu4SZN1iWa3VAYl"),
+    ("2023-12-10_post-744271856122_img-1.jpg", "10 Dec 2023", "Samakal", "আলো ছড়াচ্ছে অদম্য-১৯", "Odommo-19 is spreading light",
+     "A national daily on the journey of Odommo '19: the mobile library, hill libraries, book festivals, pad banks and relief work.", "https://www.facebook.com/odommo.19/posts/pfbid0Hpo91GuqVCgni7JP77XcV1r9JAuxzTT8CuEWTxkxBfaypdAEgABZ2ADxZSuTV1y8l"),
+    ("2023-11-12_post-ya2XCR7XYchl_img-1.jpg", "Nov 2023", "Protidiner Bangladesh", "অদম্য '১৯-এর আয়োজনে তারুণ্যের বই বিনিময় উৎসব", "A youth book exchange festival by Odommo '19",
+     "About 1,500 books exchanged at the Book Exchange Festival in Mymensingh.", "https://www.facebook.com/odommo.19/posts/pfbid0J3FG5cbFAEx8SStYuG1MMHPBZCfsGWWqP3vG9mcotA9Bou1kh1wtdya2XCR7XYchl"),
+    ("2023-09-18_post-EzzJB6WkWKol_img-1.jpg", "16 Sep 2023", "Dainik Jamalpur Songbad 24", "গফরগাঁওয়ে জলবায়ু সম্পর্কিত চিত্রাঙ্কন এবং পোস্টার ডিজাইন প্রতিযোগিতা", "Climate drawing and poster design competition in Gafargaon",
+     "About a hundred students joined Odommo '19 for Climate Movement's art and poster competition.", "https://www.facebook.com/odommo.19/posts/pfbid031t7VJ5QqxTAvxUJGwqrzd8A6n5Hba8ovhewKZfSC98TCNi6wjuVLuEzzJB6WkWKol"),
+    ("2023-08-07_post-432053916472_img-2.jpg", "Aug 2023", "Newspaper feature", "প্রত্যন্ত অঞ্চলের সুবিধাবঞ্চিতদের পাশে...", "Beside the underprivileged in remote areas",
+     "A feature on the mobile library, pad banks and climate awareness work of Odommo '19.", None),
+]
