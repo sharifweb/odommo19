@@ -244,6 +244,8 @@ EVENT_PHOTOS = {
 EVENT_PHOTOS.update({
     "2025-imran-ahmmed-wins-vso-best-volunteer-award-2024-divisional-f": [("fb-1065514375612442.jpg", "Imran Ahmmed receives the VSO Best Volunteer Award 2024")],
     "2021-hero-award-2021-top-150-of-2-000": [("2021-12-13_post-990313601641_img-3.jpg", "Odommo '19 members with the Hero Award 2021 certificate, Aarvi Foundation, 13 December 2021")],
+    "2021-recognition-at-cholo-swapno-dekhis-4th-anniversary": [("2021-11-07_post-615942605745_img-3.jpg", "An Odommo '19 member receives a crest at Cholo Swapno Dekhi's 4th anniversary, November 2021")],
+    "2019-recognition-from-brahmaputra-blood-kallyan-society-and-cholo": [("2019-11-05_post-193061614705_img-2.jpg", "An Odommo '19 member receives a crest at Cholo Swapno Dekhi's 3rd anniversary, Gafargaon, 2019")],
     "2023-members-recognised-undp-summit-vso-award-top-20-national-pre": [("2023-12-05_post-989608798255_img-2.jpg", "Odommo '19 members with their VSO National Volunteer Award 2023 certificates, International Volunteer Day 2023")],
 })
 
@@ -275,5 +277,11 @@ PRESS = [
      "Odommo '19 for Climate Movement joined the Global Climate Strike 2022 with a human chain in front of Gafargaon Press Club.", "https://www.facebook.com/odommo.19/posts/pfbid0XHsGFzR52TMmmKWQ3C69jqjDVcmMVbbp8rpRcX7GCoBBMD4gw2ERwNbUs1RFBoVxl"),
     ("2022-09-11_post-5re6Snuog75l_img-1.jpg", "Sep 2022", "Desh Rupantor", "স্কুলে স্কুলে ঘুরে বেড়াচ্ছে ভ্রাম্যমাণ পাঠাগার", "A mobile library travelling from school to school",
      "The Odommo '19 mobile library visits schools in Gafargaon on set days so students can borrow books and take them home.", "https://www.facebook.com/odommo.19/posts/pfbid024DXv1NYSjAzi1bQYQhdLE4ae4bnzNtQExBTWiJyz86rYuAWysqRfp5re6Snuog75l"),
+    ("2022-01-16_post-5pK1uudR28Dl_img-1.jpg", "Jan 2022", "Dainik Shokaler Somoy", "অদম্য '১৯ এর 'উষ্ণতার ছোঁয়া - সিজন ৪' অনুষ্ঠিত", "Odommo '19's Ushnotar Chhoya Season 4 held",
+     "Warm clothes collected in Mymensingh, Lalmonirhat, Gazipur, Dhaka and Rangpur reached about 300 people in Char Paikerchhara, Bhurungamari, Kurigram.", "https://www.facebook.com/odommo.19/posts/pfbid036w87MqNAmr4TnEPC1zH8Uk8mW3HCC9oryVLSnnmBqPLM9m4pvLKmX5pK1uudR28Dl"),
+    ("2022-01-08_post-863705247635_img-1.jpg", "Jan 2022", "Newspaper report", "আলো ছড়াচ্ছে অদম্য '১৯ এর প্যাড ব্যাংক", "Odommo '19's pad bank is spreading light",
+     "The pad bank gives about 2,000 female students at one school and two colleges in Gafargaon free sanitary pads.", "https://www.facebook.com/odommo.19/posts/pfbid0Mh1DuMP9RuTh2Rz2wn6JYEeP9ZjCFHp1iqFuGDNtG1rH6dv9jv63GX32L6EvmKkpl"),
+    ("2021-09-07_post-KBV4fE8tLm7l_img-1.jpg", "Sep 2021", "Ajker Patrika", "সব ভালো কাজে তাঁরা", "They are in every good work",
+     "A feature on Odommo '19, founded in Gafargaon on 4 October 2018: food support in the pandemic, a library, the pad bank, blood donation and awareness work.", "https://www.facebook.com/odommo.19/posts/pfbid02ZevcD7i4haK2J4ixMBThzoWDJKiL2sCWcF83Z3g3Y5u9MWQjnWnisKBV4fE8tLm7l"),
 ]
 PRESS.sort(key=lambda p: p[0][:10], reverse=True)
