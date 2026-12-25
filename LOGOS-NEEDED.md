@@ -42,7 +42,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | Chir Omlan 20 | Local and community partners | chir-omlan-20.png |
 | Clean Up Gafargaon | Local and community partners | clean-up-gafargaon.png |
 | Dola Re-usable Pad | National networks and NGOs | dola-re-usable-pad.png |
-| GIGHS Debating Society | Schools and universities | gighs-debating-society.png |
 | Gafargaon Press Club | Local and community partners | gafargaon-press-club.png |
 | Global Climate Media Network | National networks and NGOs | global-climate-media-network.png |
 | Idea Prokashon | Media, publishers and platforms | idea-prokashon.png |

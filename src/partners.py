@@ -137,7 +137,7 @@ P = [
     # ---------------- schools and universities
     ("Bangladesh Agricultural University", "edu", "bangladesh-agricultural-university-fb.png", FB + "www.bau.edu.bd", ["Bangladesh Agricultural University"]),
     ("Gafargaon Islamia Govt. High School", "edu", "gafargaon-islamia-govt-high-school-fb.png", FB + "gafargaonisghs", ["Gafargaon Islamia Govt. High School"]),
-    ("GIGHS Debating Society", "edu", None, None, ["GIGHS Debating Society"]),
+    ("GIGHS Debating Society", "edu", "gighs-debating-society-fb.png", None, ["GIGHS Debating Society"]),
     ("Gafargaon Central School and College", "edu", "gafargaon-central-school-and-college-fb.png", FB + "gcsc2020", ["Gafargaon Central School and College"]),
     ("Sayantan Supriya Niketan", "edu", None, None, ["Sayantan Supriya Niketan"]),
     ("M R College", "edu", None, None, ["M R College"]),
