@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero, logo, event_row %}
 {% block main %}
-{{ page_hero(p.name, groups[p.group] ~ ' · with Odommo \'19 since ' ~ (p.years|string)[:4], [('partners.html','Partners'),(None, p.name)], R) }}
+{{ page_hero(p.name, groups[p.group] ~ ', with Odommo \'19 since ' ~ (p.years|string)[:4], [('partners.html','Partners'),(None, p.name)], R) }}
 <section class="section"><div class="wrap ev-layout">
   <div>
     <span class="eyebrow">What we did together</span>

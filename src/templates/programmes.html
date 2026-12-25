@@ -1,10 +1,10 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero %}
 {% block main %}
-{{ page_hero('Our programmes', 'Long-running programmes that grew out of single events. Each page tells the whole story, with the numbers and every related event.', [(None,'Programmes')], R, img='od-mobile-library.jpg') }}
+{{ page_hero('Our programmes', 'Long-running programmes that grew out of single events. Each page tells the whole story, with the numbers and every related event.', [(None,'Programmes')], R, img=banner) }}
 <section class="section"><div class="wrap">
   <div class="pg-grid">{% for p in programmes %}
-  <a class="pg reveal" href="{{ R }}programmes/{{ p.slug }}.html">
-    <div class="pg-img"><img src="{{ R }}assets/img/th/{{ p.cover }}" alt="{{ p.title }}" loading="lazy"><span class="tag"><i style="background:{{ sectors[p.s].color }}"></i>{{ sectors[p.s].name }}</span></div>
+  <a class="pg sp tilt reveal" href="{{ R }}programmes/{{ p.slug }}.html">
+    <div class="pg-img">{{ pic(R, p.cover, p.title, '(min-width:900px) 380px, 90vw') }}<span class="tag"><i style="background:{{ sectors[p.s].color }}"></i>{{ sectors[p.s].name }}</span></div>
     <div class="pg-body"><small>{{ p.years }}</small><h3>{{ p.title }}</h3><p>{{ p.short }}</p>
       <div class="mini-nums">{% for n, l in p.nums[:2] %}<span><b>{{ n }}</b> {{ l }}</span>{% endfor %}</div>
       <span class="link-arrow">Read more</span></div>

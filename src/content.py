@@ -13,6 +13,9 @@ ORG = {
     "fb": "https://www.facebook.com/odommo.19",
     "fb_pathagar": "https://www.facebook.com/odommo19.pathagar",
     "fb_climate": "https://www.facebook.com/odommo19.climate",
+    "join": "https://forms.gle/Ee1PwrqNEW9gUiys9",
+    "ig": "https://www.instagram.com/odommo.19/",
+    "li": "https://www.linkedin.com/company/odommo-19-youth-foundation/",
 }
 
 MISSION = ("To empower adolescents and youth across Bangladesh with the knowledge, skills, and opportunities to lead healthy, "
@@ -49,7 +52,7 @@ IMPACT = [
     ("~3,000", "students reached by 'Awareness Will Stop Violence' in 8 unions", "Facebook post, Feb 2023"),
     ("5 + 3", "model plastic-free tea stalls and grocery shops", "Facebook posts, Jan and Apr 2026"),
     ("88.5%", "of surveyed citizens ready to bring their own bag", "Citizen survey, 2026"),
-    ("1 of 1,301", "Iris Prize 2026 STEM Prize Global Runner-Up, 108 countries", "The Iris Project, Nov 2026"),
+    ("1 of 1,301", "Iris Prize 2026 Stem Prize Global Runner-Up, 108 countries", "The Iris Project, Nov 2026"),
 ]
 
 STORY = [
@@ -151,7 +154,7 @@ PROGRAMMES = [
                 "From mid-2025, with ActionAid Bangladesh's GOLD programme and later The Asia Foundation's PERI programme (funded by FCDO), "
                 "Odommo's Mymensingh team turned the problem into a city-wide youth movement: awareness, a plastic-free market, model "
                 "shops, street drama, an art exhibition, a youth manifesto and a memorandum to the City Corporation. The project was named "
-                "Global Runner-Up of the Iris Prize 2026 STEM Prize from 1,301 applications in 108 countries.",
+                "Global Runner-Up of the Iris Prize 2026 Stem Prize from 1,301 applications in 108 countries.",
      "nums": [("5", "model plastic-free tea stalls"), ("3", "model grocery shops"), ("10", "street-drama shows"), ("100+", "artworks exhibited"), ("88.5%", "citizens ready to bring own bag"), ("1,301", "Iris Prize applications; we were Global Runner-Up")],
      "ids": [141, 143, 145, 147, 152, 155, 157, 158, 159, 160, 161, 162, 165, 168, 169]},
     {"slug": "pathagar-and-mobile-library", "title": "Odommo '19 Pathagar and the Mobile Library", "bn": "অদম্য '১৯ পাঠাগার ও ভ্রাম্যমাণ পাঠাগার", "s": "EDU",
@@ -217,7 +220,7 @@ TOP_PROGRAMMES = ["zero-plastic-movement", "pathagar-and-mobile-library", "book-
                   "global-climate-strike", "climate-diplomacy", "ushnotar-chhoya"]
 
 AWARDS = [
-    ("2026", "Iris Prize 2026, STEM Prize: Global Runner-Up", "The Iris Project (UK)", "For 'Zero Plastic Movement: City to River', from 1,301 applications in 108 countries."),
+    ("2026", "Iris Prize 2026, Stem Prize: Global Runner-Up", "The Iris Project (UK)", "For 'Zero Plastic Movement: City to River', from 1,301 applications in 108 countries."),
     ("2025", "Equality Award 2024", "Plan International Bangladesh", "Presented at the Youth Conclave 2025 for work on girls' rights and menstrual health."),
     ("2025", "Oitijjhya Book Influencer Award 2024: 3rd prize", "Oitijjhya Prokashoni", "For the Mobile Library, among book-based initiatives across the country."),
     ("2025", "National Youth Partner, GOLD programme", "ActionAid Bangladesh", "Selected partner for youth-led climate and plastic-free action."),

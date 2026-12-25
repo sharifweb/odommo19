@@ -5,14 +5,14 @@
 <section class="section"><div class="wrap ev-layout">
   <article class="ev-main">
     {% if e.photos %}
-    <div class="photo-main"><img src="{{ R }}assets/img/ph/{{ e.photos[0].file }}" alt="{{ e.photos[0].alt }}" data-full="{{ R }}assets/img/ph/{{ e.photos[0].file }}" data-cap="{{ e.photos[0].alt }}"></div>
+    <div class="photo-main">{{ pic(R, e.photos[0].file, e.photos[0].alt, '(min-width:960px) 700px, 94vw', '', True, None, 'data-cap="' ~ e.photos[0].alt|e ~ '"') }}</div>
     {% endif %}
     <span class="eyebrow">About this {{ e.kind_name|lower }}</span>
     <p class="desc">{{ e.desc }}</p>
     {% if e.nums %}<h3 class="mt">Impact and key numbers</h3>
     <div class="numtiles">{% for n in e.nums %}<div><b>{{ n[0] }}</b><span>{{ n[1] }}</span></div>{% endfor %}</div>{% endif %}
     {% if e.photos|length > 1 %}<h3 class="mt">Photos</h3>
-    <div class="thumbs">{% for p in e.photos[1:] %}<img src="{{ R }}assets/img/th/{{ p.file }}" alt="{{ p.alt }}" data-full="{{ R }}assets/img/ph/{{ p.file }}" data-cap="{{ p.alt }}" loading="lazy">{% endfor %}</div>{% endif %}
+    <div class="thumbs">{% for p in e.photos[1:] %}{{ pic(R, p.file, p.alt, '(min-width:640px) 200px, 45vw', '', False, None, 'data-cap="' ~ p.alt|e ~ '"') }}{% endfor %}</div>{% endif %}
     {% if not e.photos %}<p class="note">Photos of this {{ e.kind_name|lower }} are on the original Facebook post linked on this page.</p>{% endif %}
     {% if e.programmes %}<h3 class="mt">Part of</h3><p>{% for p in e.programmes %}<a class="link-arrow" href="{{ R }}programmes/{{ p.slug }}.html">{{ p.title }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</p>{% endif %}
     <div class="pager">
@@ -32,7 +32,7 @@
       </div></div>
     {% if e.ext %}<div class="box"><h4>{% if e.kind == 'recognition' %}Given by and with{% else %}Partners and co-organisers{% endif %}</h4>
       <div class="org-list">{% for p, role in e.ext %}
-        <a class="org" href="{{ R }}partners/{{ p.slug }}.html"><span class="lg">{{ logo(p, R) }}</span><span><b>{{ p.name }}</b><small>{% if role %}{{ role[0]|upper }}{{ role[1:] }} &middot; {% endif %}{{ groups[p.group] }}</small></span></a>
+        <a class="org" href="{{ R }}partners/{{ p.slug }}.html"><span class="lg">{{ logo(p, R) }}</span><span><b>{{ p.name }}</b><small>{% if role %}{{ role[0]|upper }}{{ role[1:] }}, {% endif %}{{ groups[p.group] }}</small></span></a>
       {% endfor %}</div></div>{% endif %}
   </aside>
 </div></section>

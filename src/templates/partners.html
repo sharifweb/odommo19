@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero, logo, logo_tile %}
 {% block main %}
-{{ page_hero('Partners', partner_count ~ ' organisations have worked with Odommo \'19 on at least one activity since 2018. Open a partner to see everything we did together.', [(None,'Partners')], R, img='pw-03-gold-market.jpg') }}
+{{ page_hero('Partners', partner_count ~ ' organisations have worked with Odommo \'19 on at least one activity since 2018. Open a partner to see everything we did together.', [(None,'Partners')], R, img=banner) }}
 <section class="section" style="padding-bottom:40px"><div class="wrap">
   <div class="head"><div><span class="eyebrow">Key partners</span><h2>Organisations we work with most</h2></div></div>
   <div class="logo-wall">{% for p in key %}{{ logo_tile(p, R) }}{% endfor %}</div>

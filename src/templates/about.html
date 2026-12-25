@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero %}
 {% block main %}
-{{ page_hero('About Odommo \'19', 'A youth-led, non-political, voluntary foundation, founded by three classmates on their school field in Gafargaon, Mymensingh, on 4 October 2018.', [(None,'About us')], R, img='od-y2018-street-school.jpg', bn=site.bn) }}
+{{ page_hero('About Odommo \'19', 'A youth-led, non-political, voluntary foundation, founded by three classmates on their school field in Gafargaon, Mymensingh, on 4 October 2018.', [(None,'About us')], R, img=banner, bn=site.bn) }}
 <section class="section"><div class="wrap split">
   <div class="prose reveal">
     <span class="eyebrow">Our story</span><h2>Three classmates, pocket money and a promise to help.</h2>
@@ -8,12 +8,12 @@
     <p>Within weeks they were teaching at a school for street children, handing out blankets and testing the blood groups of more than 400 people on Victory Day. Eight years later Odommo '19 Youth Foundation is registered with the Department of Youth Development, has 300+ volunteers in seven districts, works with 30+ partner organisations, and its members have represented Bangladeshi youth at LCOY Bangladesh and COP31.</p>
     <p>We keep every programme small enough to do well and public enough to check: each activity on this website links to the original post.</p>
   </div>
-  <div class="mosaic four reveal">{% for m in mosaic %}<img src="{{ R }}assets/img/th/{{ m.file }}" alt="{{ m.alt }}" loading="lazy">{% endfor %}</div>
+  <div class="mosaic four reveal">{% for m in mosaic %}{{ pic(R, m.file, m.alt, '(min-width:900px) 380px, 90vw', 'tilt') }}{% endfor %}</div>
 </div></section>
 <section class="section alt"><div class="wrap">
   <div class="grid-2">
-    <div class="box reveal"><h4>Mission</h4><p style="font-size:1.08rem;color:var(--navy)">{{ mission }}</p></div>
-    <div class="box reveal"><h4>Vision</h4><p style="font-size:1.08rem;color:var(--navy)">{{ vision }}</p></div>
+    <div class="box sp reveal"><h4>Mission</h4><p style="font-size:1.08rem;color:var(--navy)">{{ mission }}</p></div>
+    <div class="box sp reveal"><h4>Vision</h4><p style="font-size:1.08rem;color:var(--navy)">{{ vision }}</p></div>
   </div>
   <h3 class="mt">Core values</h3>
   <div class="values">{% for v, t in values %}<div class="reveal"><b>{{ v }}</b><p>{{ t }}</p></div>{% endfor %}</div>
@@ -24,8 +24,8 @@
 </div></section>
 <section class="section grow-sec"><div class="wrap">
   <div class="head"><div><span class="eyebrow">Eight years, twelve turning points</span><h2>How we grew</h2></div><p class="lead">From a circle of classmates on a school field to a side event at a UN climate summit. Tap any moment to see the full story and the original post.</p></div>
-  <div class="grow">{% for g in growth %}<a class="gcard reveal" href="{{ R }}events/{{ g.e.slug }}.html">
-    <div class="gimg">{% if g.photo %}<img src="{{ R }}assets/img/th/{{ g.photo }}" alt="{{ g.head }}" loading="lazy">{% endif %}<span class="gyear">{{ g.year }}</span></div>
+  <div class="grow">{% for g in growth %}<a class="gcard sp reveal" href="{{ R }}events/{{ g.e.slug }}.html">
+    <div class="gimg">{% if g.photo %}{{ pic(R, g.photo, g.head, '(min-width:900px) 380px, 90vw') }}{% endif %}<span class="gyear">{{ g.year }}</span></div>
     <div class="gbody"><small>{{ g.e.date }}</small><h3>{{ g.head }}</h3><p>{{ g.text }}</p><span class="link-arrow">Read the story</span></div></a>{% endfor %}</div>
   <div class="grid-2 mt">
     <div class="box"><h4>Key dates</h4><dl class="mile mt">{% for d, t in milestones %}<dt>{{ d }}</dt><dd>{{ t }}</dd>{% endfor %}</dl></div>

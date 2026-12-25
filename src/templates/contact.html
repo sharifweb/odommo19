@@ -1,9 +1,9 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero %}
 {% block main %}
-{{ page_hero('Get involved', 'Volunteer, partner with us or support a programme. Write to us or message our Facebook page, and a member of the team will reply.', [(None,'Contact')], R, img='pw-23-training-dec2025.jpg') }}
+{{ page_hero('Get involved', 'Volunteer, partner with us or support a programme. Write to us or message our Facebook page, and a member of the team will reply.', [(None,'Contact')], R, img=banner) }}
 <section class="section"><div class="wrap">
   <div class="contact-cards">
-    <div class="box"><h4>Volunteer</h4><b>Join a team near you</b><p class="small">School, college and university students join through our member intakes, announced on Facebook. Teams work in Gafargaon, Mymensingh, Jamalpur, Dhaka and more.</p><a class="link-arrow" href="{{ site.fb }}" target="_blank" rel="noopener">Watch for the next intake</a></div>
+    <div class="box"><h4>Volunteer</h4><b>Join a team near you</b><p class="small">School, college and university students join through our member intakes, announced on Facebook. Teams work in Mymensingh, Gafargaon, Jamalpur, Dhaka and more.</p><a class="btn btn-green" href="{{ site.join }}" target="_blank" rel="noopener">Join as a member (2027 form)</a></div>
     <div class="box"><h4>Partner</h4><b>Run a programme with us</b><p class="small">We work with NGOs, UN agencies, government offices, libraries, schools and publishers on climate, reading, health and youth leadership.</p><a class="link-arrow" href="mailto:{{ site.email }}?subject=Partnership%20with%20Odommo%20'19">Email us about a partnership</a></div>
     <div class="box"><h4>Support</h4><b>Books, kits and time</b><p class="small">Donate books to the Pathagar and the Mobile Library, sponsor menstrual-health kits, or lend your skills for a training.</p><a class="link-arrow" href="{{ site.fb_pathagar }}" target="_blank" rel="noopener">Odommo '19 Pathagar</a></div>
   </div>
@@ -13,6 +13,8 @@
     <dl class="facts"><dt>Email</dt><dd><a href="mailto:{{ site.email }}">{{ site.email }}</a></dd>
     <dt>Office</dt><dd>{{ site.address }}</dd>
     <dt>Facebook</dt><dd><a href="{{ site.fb }}" target="_blank" rel="noopener">facebook.com/odommo.19</a></dd>
+    <dt>Instagram</dt><dd><a href="{{ site.ig }}" target="_blank" rel="noopener">instagram.com/odommo.19</a></dd>
+    <dt>LinkedIn</dt><dd><a href="{{ site.li }}" target="_blank" rel="noopener">Odommo '19 Youth Foundation</a></dd>
     <dt>Library</dt><dd><a href="{{ site.fb_pathagar }}" target="_blank" rel="noopener">facebook.com/odommo19.pathagar</a></dd>
     <dt>Climate</dt><dd><a href="{{ site.fb_climate }}" target="_blank" rel="noopener">facebook.com/odommo19.climate</a></dd>
     <dt>Registration</dt><dd>Department of Youth Development, No. {{ site.reg }}</dd></dl></div>

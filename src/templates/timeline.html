@@ -1,10 +1,10 @@
 {% extends "base.html" %}{% from "macros.html" import page_hero %}
 {% block main %}
-{{ page_hero('Year by year', 'Our record from the first membership forms in October 2018 to COP31 in November 2026. Every entry links to the original post on our Facebook page.', [(None,'Year by year')], R, img='pw-04-crowd.jpg') }}
+{{ page_hero('Year by year', 'Our record from the first membership forms in October 2018 to COP31 in November 2026. Every entry links to the original post on our Facebook page.', [(None,'Year by year')], R, img=banner) }}
 <section class="section alt"><div class="wrap">
   {% for y in years|reverse %}
-  <a class="feature reveal" href="{{ R }}years/{{ y.year }}.html" style="background:{% if loop.index is even %}#0a2170{% else %}var(--navy){% endif %};color:#dfe6ff">
-    <div class="img"><img src="{{ R }}assets/img/ph/{{ y.cover }}" alt="{{ y.year }}" loading="lazy"></div>
+  <a class="feature sp reveal" href="{{ R }}years/{{ y.year }}.html" style="background:{% if loop.index is even %}#0a2170{% else %}var(--navy){% endif %};color:#dfe6ff">
+    <div class="img">{{ pic(R, y.cover, y.year|string, '(min-width:900px) 560px, 94vw') }}</div>
     <div class="body"><span class="eyebrow">{{ y.year }}</span><h3>{{ y.theme }}</h3><p>{{ y.lead }}</p>
       <ul style="padding-left:18px;color:#c3cdf2;font-size:.9rem">{% for e in y.top[:4] %}<li>{{ e.title }}</li>{% endfor %}</ul>
       <span class="btn btn-green" style="margin-top:10px">Open {{ y.year }}</span></div>
