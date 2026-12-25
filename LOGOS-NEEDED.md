@@ -23,7 +23,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | Sotirtho Prokashona | Media, publishers and platforms | sotirtho-prokashona.png |
 | Sukorma Foundation | National networks and NGOs | sukorma-foundation.png |
 | Surjo Sarothi Khelaghar Asar | Local and community partners | surjo-sarothi-khelaghar-asar.png |
-| Swadhin Bangla Foundation | National networks and NGOs | swadhin-bangla-foundation.png |
 | Tarunyer Alo | Local and community partners | tarunyer-alo.png |
 | Udayan Torun Sangha, Shankhchura | Local and community partners | udayan-torun-sangha-shankhchura.png |
 | Abdul Matin Khan Charitable Dispensary | Local and community partners | abdul-matin-khan-charitable-dispensary.png |
@@ -33,7 +32,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | BCPRC (Bondhu) | National networks and NGOs | bcprc-bondhu.png |
 | BUTAM | Local and community partners | butam.png |
 | Bandhan | Local and community partners | bandhan.png |
-| Bangla Academy | Government bodies | bangla-academy.png |
 | Bangladesh Self Defense Association | National networks and NGOs | bangladesh-self-defense-association.png |
 | Bashundhara Shuvosangho (Rajshahi College unit) | Local and community partners | bashundhara-shuvosangho-rajshahi-college-unit.png |
 | Bazar Bondhu | Local and community partners | bazar-bondhu.png |
@@ -67,13 +65,10 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | SheRAA | National networks and NGOs | sheraa.png |
 | Stroread | Media, publishers and platforms | stroread.png |
 | Team VAC | Local and community partners | team-vac.png |
-| UNCORA | National networks and NGOs | uncora.png |
 | WOW Festival Bangladesh | National networks and NGOs | wow-festival-bangladesh.png |
-| Wave of Humanity | National networks and NGOs | wave-of-humanity.png |
 | YCAN | National networks and NGOs | ycan.png |
 | YMCA Birishiri | Local and community partners | ymca-birishiri.png |
 | Youth Engagement in Democracy | National networks and NGOs | youth-engagement-in-democracy.png |
 | Youth For Change Bangladesh Foundation (Bangladesh Youth Coalition) | National networks and NGOs | youth-for-change-bangladesh-foundation-bangladesh-youth-coal.png |
 | Youth Social Connectivity | National networks and NGOs | youth-social-connectivity.png |
-| Youth for NDCs | National networks and NGOs | youth-for-ndcs.png |
 | YouthNet Sylhet | National networks and NGOs | youthnet-sylhet.png |
