@@ -54,7 +54,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | Make A Change | National networks and NGOs | make-a-change.png |
 | Manobikotay Kishoreganj | Local and community partners | manobikotay-kishoreganj.png |
 | Miami Food | Local and community partners | miami-food.png |
-| Microsoft | International organisations and UN agencies | microsoft.png |
 | Milon Smriti Pathagar | Local and community partners | milon-smriti-pathagar.png |
 | Mukto Chinta | Local and community partners | mukto-chinta.png |
 | Musleh Uddin Pathagar | Local and community partners | musleh-uddin-pathagar.png |

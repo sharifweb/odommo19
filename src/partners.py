@@ -31,7 +31,7 @@ P = [
     ("The Iris Project", "intl", "the-iris-project-fb-profile.png", FB + "profile.php?id=100057262856397", ["The Iris Project"]),
     ("FCDO (UK Government)", "intl", None, "https://www.gov.uk/government/organisations/foreign-commonwealth-development-office", ["FCDO"]),
     ("Embassy of Switzerland in Bangladesh", "intl", "embassy-of-switzerland-in-bangladesh-fb.png", FB + "SwissEmbassyDhaka", ["Embassy of Switzerland"]),
-    ("Microsoft", "intl", None, "https://www.microsoft.com", ["Microsoft"]),
+    ("Microsoft", "intl", "microsoft.png", "https://www.microsoft.com", ["Microsoft"]),
     ("Netcom Learning", "intl", "netcom-learning-fb.png", FB + "netcomlearningbangladesh", ["Netcom Learning"]),
     ("Fridays For Future Bangladesh", "national", "fridays-for-future-bangladesh-fb.png", FB + "fridays4future.bd", ["Fridays For Future Bangladesh", "Fridays for Future Bangladesh"]),
     ("Rotary Club of Dhaka Kawran Bazar", "intl", "rotary-club-of-dhaka-kawran-bazar-fb.png", FB + "rcdkb", ["Rotary Club of Dhaka Kawran Bazar"]),
