@@ -68,7 +68,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | WOW Festival Bangladesh | National networks and NGOs | wow-festival-bangladesh.png |
 | YCAN | National networks and NGOs | ycan.png |
 | YMCA Birishiri | Local and community partners | ymca-birishiri.png |
-| Youth Engagement in Democracy | National networks and NGOs | youth-engagement-in-democracy.png |
 | Youth For Change Bangladesh Foundation (Bangladesh Youth Coalition) | National networks and NGOs | youth-for-change-bangladesh-foundation-bangladesh-youth-coal.png |
 | Youth Social Connectivity | National networks and NGOs | youth-social-connectivity.png |
 | YouthNet Sylhet | National networks and NGOs | youthnet-sylhet.png |

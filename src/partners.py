@@ -67,7 +67,7 @@ P = [
     ("Climate Frontier", "national", "climate-frontier-fb.png", FB + "climatefrontierofficial", ["Climate Frontier"]),
     ("Youth For Change Bangladesh Foundation (Bangladesh Youth Coalition)", "national", None, None, ["Youth For Change Bangladesh Foundation (BYC)"]),
     ("Bangladesh Youth Climate Parliament", "national", "bangladesh-youth-climate-parliament-fb.png", FB + "BYCP2023", ["Bangladesh Youth Climate Parliament"]),
-    ("Youth Engagement in Democracy", "national", None, None, ["Youth Engagement in Democracy"]),
+    ("Youth Engagement in Democracy", "national", "youth-engagement-in-democracy-fb.png", None, ["Youth Engagement in Democracy"]),
     ("Global Climate Media Network", "national", None, None, ["Global Climate Media Network"]),
     ("YCAN", "national", None, None, ["YCAN"]),
     ("SheRAA", "national", None, None, ["SheRAA"]),
