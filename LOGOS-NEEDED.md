@@ -16,11 +16,9 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | Cholo Swapno Dekhi | Local and community partners | cholo-swapno-dekhi.png |
 | Eco-Pulse Panchagarh | Local and community partners | eco-pulse-panchagarh.png |
 | FCDO (UK Government) | International organisations and UN agencies | fcdo-uk-government.png |
-| Pathshishu Foundation, Gafargaon | Local and community partners | pathshishu-foundation-gafargaon.png |
 | Prothom Alo Volunteer Social Organisation | National networks and NGOs | prothom-alo-volunteer-social-organisation.png |
 | SURGE Bangladesh | National networks and NGOs | surge-bangladesh.png |
 | Sotirtho Prokashona | Media, publishers and platforms | sotirtho-prokashona.png |
-| Sukorma Foundation | National networks and NGOs | sukorma-foundation.png |
 | Surjo Sarothi Khelaghar Asar | Local and community partners | surjo-sarothi-khelaghar-asar.png |
 | Tarunyer Alo | Local and community partners | tarunyer-alo.png |
 | Udayan Torun Sangha, Shankhchura | Local and community partners | udayan-torun-sangha-shankhchura.png |
@@ -56,7 +54,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | NACOM | National networks and NGOs | nacom.png |
 | Prokriti Prokashoni | Media, publishers and platforms | prokriti-prokashoni.png |
 | RU Sociology 55th batch | Schools and universities | ru-sociology-55th-batch.png |
-| Saidpur Technical School and College | Schools and universities | saidpur-technical-school-and-college.png |
 | Sankipara Bazar Committee | Local and community partners | sankipara-bazar-committee.png |
 | Sayantan Supriya Niketan | Schools and universities | sayantan-supriya-niketan.png |
 | Stroread | Media, publishers and platforms | stroread.png |
