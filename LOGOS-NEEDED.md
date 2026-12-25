@@ -51,7 +51,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | Milon Smriti Pathagar | Local and community partners | milon-smriti-pathagar.png |
 | Musleh Uddin Pathagar | Local and community partners | musleh-uddin-pathagar.png |
 | Mymensingh District Administration | Government bodies | mymensingh-district-administration.png |
-| NACOM | National networks and NGOs | nacom.png |
 | Prokriti Prokashoni | Media, publishers and platforms | prokriti-prokashoni.png |
 | RU Sociology 55th batch | Schools and universities | ru-sociology-55th-batch.png |
 | Sankipara Bazar Committee | Local and community partners | sankipara-bazar-committee.png |
@@ -61,6 +60,5 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | WOW Festival Bangladesh | National networks and NGOs | wow-festival-bangladesh.png |
 | YCAN | National networks and NGOs | ycan.png |
 | YMCA Birishiri | Local and community partners | ymca-birishiri.png |
-| Youth For Change Bangladesh Foundation (Bangladesh Youth Coalition) | National networks and NGOs | youth-for-change-bangladesh-foundation-bangladesh-youth-coal.png |
 | Youth Social Connectivity | National networks and NGOs | youth-social-connectivity.png |
 | YouthNet Sylhet | National networks and NGOs | youthnet-sylhet.png |
