@@ -4,7 +4,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 
 | Partner | Group | Suggested file name |
 |---|---|---|
-| Sommilito Pathagar Andolon | National networks and NGOs | sommilito-pathagar-andolon.png |
 | Upazila Administration, Gafargaon | Government bodies | upazila-administration-gafargaon.png |
 | Nirbhoy Foundation | National networks and NGOs | nirbhoy-foundation.png |
 | Abhijatrik Foundation | National networks and NGOs | abhijatrik-foundation.png |
@@ -53,7 +52,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | Manobikotay Kishoreganj | Local and community partners | manobikotay-kishoreganj.png |
 | Miami Food | Local and community partners | miami-food.png |
 | Milon Smriti Pathagar | Local and community partners | milon-smriti-pathagar.png |
-| Mukto Chinta | Local and community partners | mukto-chinta.png |
 | Musleh Uddin Pathagar | Local and community partners | musleh-uddin-pathagar.png |
 | Mymensingh District Administration | Government bodies | mymensingh-district-administration.png |
 | NACOM | National networks and NGOs | nacom.png |
@@ -62,7 +60,6 @@ Drop a square PNG named as shown into `src/logos/`, add the file name to the par
 | Saidpur Technical School and College | Schools and universities | saidpur-technical-school-and-college.png |
 | Sankipara Bazar Committee | Local and community partners | sankipara-bazar-committee.png |
 | Sayantan Supriya Niketan | Schools and universities | sayantan-supriya-niketan.png |
-| SheRAA | National networks and NGOs | sheraa.png |
 | Stroread | Media, publishers and platforms | stroread.png |
 | Team VAC | Local and community partners | team-vac.png |
 | WOW Festival Bangladesh | National networks and NGOs | wow-festival-bangladesh.png |
